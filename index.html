@@ -3,317 +3,358 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yuvasri - Portfolio</title>
+    <title>Yuvasri G | Technology, Business Analysis, Product &amp; Project Operations</title>
+    <meta name="description" content="Yuvasri G is a Computer Science Engineering graduate and UI Developer with a strong technical foundation and an interest in business analysis, product operations and technology implementation.">
+    <meta name="keywords" content="Yuvasri G, Junior Business Analyst, Associate Business Analyst, Product Operations Associate, IT Implementation Associate, ERP CRM Functional Consultant Trainee, Technical Customer Success Associate, IT Project Coordinator, UI Developer, React, Computer Science Engineering, Chennai">
+    <meta name="author" content="Yuvasri G">
+    <meta name="theme-color" content="#0a0a0f">
+    <link rel="canonical" href="https://yuvasri494.github.io/portfolio-yuva/">
+
+    <!-- Preview shown when the link is shared on LinkedIn, WhatsApp, etc. -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Yuvasri G | Technology, Business Analysis, Product &amp; Project Operations">
+    <meta property="og:description" content="Computer Science Engineering graduate connecting people, processes and technology to create practical solutions.">
+    <meta property="og:url" content="https://yuvasri494.github.io/portfolio-yuva/">
+    <meta property="og:image" content="https://yuvasri494.github.io/portfolio-yuva/Untitled%20design%20(1).jpg">
+    <meta property="og:image:alt" content="Portrait of Yuvasri G">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Yuvasri G",
+        "url": "https://yuvasri494.github.io/portfolio-yuva/",
+        "jobTitle": "UI Developer",
+        "worksFor": { "@type": "Organization", "name": "Team Tweaks" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "GRT Institute of Engineering and Technology" },
+        "sameAs": [
+            "https://github.com/Yuvasri494",
+            "https://www.linkedin.com/in/yuvasri-govindarajan-530a65294"
+        ]
+    }
+    </script>
+
+    <link rel="icon" type="image/jpeg" href="log2%20.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap">
     <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/909c5fc6ae.js" crossorigin="anonymous"></script>
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="https://kit.fontawesome.com/909c5fc6ae.js" crossorigin="anonymous" defer></script>
 </head>
 <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <!-- Animated Background -->
-    <div class="animated-bg"></div>
-    <canvas id="particles"></canvas>
+    <div class="animated-bg" aria-hidden="true"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
 
     <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" aria-hidden="true"></div>
 
     <!-- Navigation -->
-    <nav class="navbar">
-        <div class="logo-container">
-            <img src="log2 .jpeg" alt="Logo" class="logo">
+    <header class="navbar">
+        <a href="#home" class="logo-container" aria-label="Yuvasri, back to top">
+            <img src="log2%20.jpeg" alt="" class="logo" width="44" height="44">
             <span class="logo-text">Yuvasri</span>
-        </div>
-        
-        <div class="hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+        </a>
 
-        <ul class="nav-menu" id="navMenu">
-            <li><a href="#home" class="nav-link">Home</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#services" class="nav-link">Services</a></li>
-            <li><a href="#portfolio" class="nav-link">Works</a></li>
-            <li><a href="#skill" class="nav-link">Skills</a></li>
-            <li><a href="#achievements" class="nav-link">Achievements</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-    </nav>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu" id="navMenu" aria-label="Main">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#expertise" class="nav-link">Expertise</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#portfolio" class="nav-link">Projects</a>
+            <a href="#achievements" class="nav-link">Achievements</a>
+            <a href="#skill" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="Yuvasri.pdf" download class="nav-resume">Resume</a>
+        </nav>
+    </header>
+
+    <main id="main">
 
     <!-- Hero Section -->
     <section id="home" class="hero-section">
         <div class="hero-content">
             <div class="hero-text">
-                <p class="hero-subtitle" data-aos="fade-up">MERN STACK / FULL STACK DEVELOPER</p>
-                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
-                    Hello!, I'm <br>
-                    <span class="gradient-text typed-text"></span>
-                    <span class="cursor-blink">|</span>
+                <h1 class="hero-title">
+                    <span class="line"><span>Hello, I'm</span></span>
+                    <span class="line"><span class="gradient-text">Yuvasri.</span></span>
                 </h1>
-                <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
-                    Crafting digital experiences with creativity & innovation
-                </p>
-                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
-                    <a href="#portfolio" class="btn-primary glow-effect">View My Work</a>
-                    <a href="#contact" class="btn-secondary">Get In Touch</a>
+                <p class="hero-subtitle">Technology <i>|</i> Business Analysis <i>|</i> Product &amp; Project Operations</p>
+                <p class="hero-description">Computer Science Engineering graduate with a strong technical foundation and an interest in business analysis, product operations and technology-driven problem solving. I enjoy understanding how systems work, identifying business needs and connecting people, processes and technology to create practical solutions.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn-primary">Explore My Work</a>
+                    <a href="Yuvasri.pdf" download class="btn-secondary"><i class="fas fa-download" aria-hidden="true"></i> Download Resume</a>
                 </div>
             </div>
-            <div class="hero-image" data-aos="fade-left" data-aos-delay="400">
-                <div class="image-wrapper">
-                    <img src="Untitled design (1).jpg" alt="Yuvasri">
-                    <div class="image-glow"></div>
-                </div>
+            <div class="hero-image">
+                <img src="Untitled%20design%20(1).jpg" alt="Portrait of Yuvasri" width="1200" height="1200" fetchpriority="high">
             </div>
         </div>
-        <div class="scroll-indicator">
-            <div class="mouse"></div>
-            <p>Scroll Down</p>
-        </div>
+        <ul class="hero-highlights">
+            <li><i class="fas fa-graduation-cap" aria-hidden="true"></i> Computer Science Engineering Graduate</li>
+            <li><i class="fas fa-laptop-code" aria-hidden="true"></i> Technical Project Experience</li>
+            <li><i class="fas fa-people-group" aria-hidden="true"></i> Leadership &amp; Team Collaboration</li>
+        </ul>
     </section>
 
     <!-- About Section -->
     <section id="about" class="about-section">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <h2 class="section-title" data-aos="fade-up">About me</h2>
+            <p class="about-statement" data-words>I build the interface, and I ask what the business needs it to do. The most useful technology starts with understanding the people and the process behind it.</p>
             <div class="about-content">
-                <div class="about-image" data-aos="fade-right">
-                    <div class="image-frame">
-                        <img src="IMG-20250310-WA0026.jpg" alt="About Yuvasri">
-                        <div class="frame-border"></div>
-                    </div>
+                <div class="about-image" data-aos="wipe">
+                    <img src="IMG-20250310-WA0026.jpg" alt="Yuvasri standing in front of a colourful city mural" loading="lazy" width="1200" height="1600">
                 </div>
-                <div class="about-text" data-aos="fade-left">
-                    <h3>Hey there! 👋</h3>
-                    <p>I'm <strong>Yuvasri</strong>, a B.E. Computer Science Engineering graduate with 6 months of hands-on MERN Stack internship experience and a passion for building full-stack, real-world applications.</p>
-                    <p>With strong communication and team collaboration skills, I've successfully led events like GRT TEXPO'24 as a Paper Presentation Coordinator, ranked Top 50 globally in the CyborgDB Hackathon, won 2nd Prize at a National Cybersecurity Hackathon, and co-authored a published IEEE research paper.</p>
-                    <p>I believe in leading with empathy and motivating my team to bring out their best. Every project I take is a step towards blending innovation with impact.</p>
-                    <p class="highlight">Let's connect, collaborate, and create something awesome! 🚀</p>
-
-                    <div class="tab-container">
-                        <div class="tab-buttons">
-                            <button class="tab-btn active" data-tab="skills">Skills</button>
-                            <button class="tab-btn" data-tab="experience">Experience</button>
-                            <button class="tab-btn" data-tab="education">Education</button>
-                        </div>
-
-                        <div class="tab-content active" id="skills">
-                            <ul class="info-list">
-                                <li>
-                                    <i class="fas fa-code"></i>
-                                    <div>
-                                        <strong>Full Stack Development</strong>
-                                        <p>Building end-to-end apps with MongoDB, Express, React & Node.js</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <i class="fas fa-palette"></i>
-                                    <div>
-                                        <strong>UI/UX</strong>
-                                        <p>Creating intuitive, responsive user experiences</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <i class="fas fa-lightbulb"></i>
-                                    <div>
-                                        <strong>Problem Solving</strong>
-                                        <p>Hackathon-tested technical thinking under pressure</p>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div class="tab-content" id="experience">
-                            <ul class="info-list">
-                                <li>
-                                    <i class="fas fa-briefcase"></i>
-                                    <div>
-                                        <strong>MERN Stack Intern — Team Tweaks</strong>
-                                        <p>6-month internship: real-time project development across the MERN stack, frontend UI and backend feature implementation</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <i class="fas fa-briefcase"></i>
-                                    <div>
-                                        <strong>Web Developer Intern — Inertz Technologies & Techno Hacks</strong>
-                                        <p>Built responsive UI components using HTML, CSS, and JavaScript</p>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div class="tab-content" id="education">
-                            <ul class="info-list">
-                                <li>
-                                    <i class="fas fa-graduation-cap"></i>
-                                    <div>
-                                        <strong>2022</strong>
-                                        <p>St Mary's Matric Higher Secondary School, Pallipet</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <i class="fas fa-graduation-cap"></i>
-                                    <div>
-                                        <strong>2022 – 2026</strong>
-                                        <p>B.E Computer Science Engineering - GRT Institute of Engineering and Technology (CGPA: 8.1/10)</p>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
+                <div class="about-text">
+                    <div data-aos="fade-up">
+                        <h3>Technical background</h3>
+                        <p>I hold a B.E. in Computer Science Engineering and work as a UI Developer. I have built web applications with React, JavaScript, HTML and CSS, connected them to REST APIs, and designed the databases behind them.</p>
+                    </div>
+                    <div data-aos="fade-up">
+                        <h3>Business perspective</h3>
+                        <p>Building a hospital management system taught me that the hard part is often the workflow: who does what, in which order, and what happens when two people want the same slot. That is what draws me to business analysis, product workflows and technology implementation, and I am building my knowledge of them now.</p>
+                    </div>
+                    <div data-aos="fade-up">
+                        <h3>Working with people</h3>
+                        <p>I led the technical team of my campus Google Developer Group, coordinated paper presentations at GRT TEXPO 2024 and presented an IEEE research paper. Each one meant explaining technical ideas to people with different backgrounds.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services-section">
+    <!-- Core Competencies -->
+    <section id="expertise" class="expertise-section">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">My Services</h2>
-            <div class="services-grid">
-                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="service-icon">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <h3>Full Stack Development</h3>
-                    <p>Building complete web applications with React, Node.js, Express, and MongoDB — from database design to deployment</p>
-                    <div class="service-hover"></div>
-                </div>
-
-                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="service-icon">
-                        <i class="fa-solid fa-code-branch"></i>
-                    </div>
-                    <h3>Web Design</h3>
-                    <p>Designing responsive and modern websites with a strong focus on user experience, clean UI, and inclusive accessibility</p>
-                    <div class="service-hover"></div>
-                </div>
-
-                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
-                    <div class="service-icon">
-                        <i class="fa-solid fa-palette"></i>
-                    </div>
-                    <h3>UI/UX Design</h3>
-                    <p>I design clean, engaging, and user-friendly interfaces that enhance digital experiences and bring ideas to life</p>
-                    <div class="service-hover"></div>
-                </div>
+            <h2 class="section-title" data-aos="fade-up">Core competencies</h2>
+            <p class="section-intro" data-aos="fade-up">Three strengths that work together, each marked by how well I know it today.</p>
+            <div class="pillars">
+                <article class="pillar">
+                    <i class="fas fa-code pillar-icon" aria-hidden="true"></i>
+                    <h3>Technical Foundation</h3>
+                    <p>I understand how software is built because I build it.</p>
+                    <h4 class="level level-hands">Hands-on experience</h4>
+                    <ul>
+                        <li>Web application development</li>
+                        <li>React.js and JavaScript</li>
+                        <li>HTML, CSS and Bootstrap</li>
+                        <li>REST APIs and MongoDB</li>
+                        <li>Figma and UI understanding</li>
+                    </ul>
+                    <h4 class="level level-working">Working knowledge</h4>
+                    <ul>
+                        <li>Computer science fundamentals</li>
+                        <li>SQL</li>
+                        <li>Software development lifecycle</li>
+                    </ul>
+                </article>
+                <article class="pillar">
+                    <i class="fas fa-diagram-project pillar-icon" aria-hidden="true"></i>
+                    <h3>Business Analysis &amp; Product Understanding</h3>
+                    <p>I am learning to turn a business need into a clear requirement.</p>
+                    <h4 class="level level-working">Working knowledge</h4>
+                    <ul>
+                        <li>Product workflow understanding</li>
+                        <li>SDLC</li>
+                    </ul>
+                    <h4 class="level level-learning">Currently learning</h4>
+                    <ul>
+                        <li>Business analysis fundamentals</li>
+                        <li>Requirement gathering</li>
+                        <li>BRD, FRD and functional requirements</li>
+                        <li>User stories and use cases</li>
+                        <li>Process mapping</li>
+                        <li>ERP and CRM fundamentals</li>
+                    </ul>
+                </article>
+                <article class="pillar">
+                    <i class="fas fa-users pillar-icon" aria-hidden="true"></i>
+                    <h3>Leadership &amp; Collaboration</h3>
+                    <p>I have led a technical team and coordinated events with real deadlines.</p>
+                    <h4 class="level level-hands">Hands-on experience</h4>
+                    <ul>
+                        <li>Technical leadership</li>
+                        <li>Team coordination</li>
+                        <li>Team collaboration</li>
+                        <li>Event management</li>
+                        <li>Problem solving</li>
+                        <li>Communication and presentation</li>
+                    </ul>
+                    <h4 class="level level-working">Working knowledge</h4>
+                    <ul>
+                        <li>Project coordination</li>
+                    </ul>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Portfolio Section -->
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Experience and education</h2>
+            <ol class="timeline">
+                <li class="timeline-item current" data-aos="fade-up">
+                    <p class="timeline-date">Current role</p>
+                    <div>
+                        <h3>UI Developer</h3>
+                        <p class="timeline-org">Team Tweaks</p>
+                        <ul>
+                            <li>Develop responsive websites with HTML, CSS and Bootstrap</li>
+                            <li>Implement user interfaces in React</li>
+                            <li>Convert Figma designs into working web pages</li>
+                            <li>Contribute UI improvements and ongoing project development</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="timeline-item" data-aos="fade-up">
+                    <p class="timeline-date">2025</p>
+                    <div>
+                        <h3>Web Developer Intern</h3>
+                        <p class="timeline-org">Inertz Technologies &amp; Techno Hacks</p>
+                        <p>Built responsive UI components from design requirements using HTML, CSS and JavaScript.</p>
+                    </div>
+                </li>
+                <li class="timeline-item" data-aos="fade-up">
+                    <p class="timeline-date">2022 – 2026</p>
+                    <div>
+                        <h3>B.E. Computer Science Engineering</h3>
+                        <p class="timeline-org">GRT Institute of Engineering and Technology</p>
+                        <p>CGPA: 8.1 / 10</p>
+                    </div>
+                </li>
+                <li class="timeline-item" data-aos="fade-up">
+                    <p class="timeline-date">2022</p>
+                    <div>
+                        <h3>Higher Secondary Education</h3>
+                        <p class="timeline-org">St Mary's Matric Higher Secondary School, Pallipet</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
     <section id="portfolio" class="portfolio-section">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">My Work</h2>
-            <div class="portfolio-grid">
-                <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="portfolio-image">
-                        <img src="mediflow.png" alt="MediFlow">
-                        <div class="portfolio-overlay">
-                            <h3>MediFlow — Hospital Management System</h3>
-                            <p>Full-stack MERN app with JWT auth, role-based access (Admin/Doctor/Patient), appointment booking with double-booking prevention, and a real-time queue-position feature using Socket.IO.</p>
-                            <a href="https://github.com/Yuvasri494/mediflow/blob/main/README.md" target="_blank" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Project
-                            </a>
-                        </div>
+            <h2 class="section-title" data-aos="fade-up">Projects</h2>
+            <p class="section-intro" data-aos="fade-up">What each one solves, who it is for, and how I built it.</p>
+
+            <!-- Featured: MediFlow -->
+            <article class="feature">
+                <div class="feature-shot">
+                    <img src="mediflow.png" alt="MediFlow welcome screen with separate administrator, doctor and patient portals" loading="lazy" width="1915" height="848">
+                </div>
+                <div class="feature-head" data-aos="fade-up">
+                    <div>
+                        <h3>MediFlow</h3>
+                        <p class="project-type">Hospital Management System</p>
+                    </div>
+                    <a href="https://github.com/Yuvasri494/mediflow" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> View on GitHub</a>
+                </div>
+                <p class="feature-overview" data-aos="fade-up">A full-stack platform that brings patients, doctors and administrators into one system for appointments, live queues, prescriptions and department management.</p>
+                <dl class="facts">
+                    <div data-aos="fade-up"><dt>Business problem</dt><dd>When booking, queues and records are handled separately, slots can clash and patients cannot tell how long they will wait.</dd></div>
+                    <div data-aos="fade-up"><dt>Target users</dt><dd>Patients, doctors and hospital administrators, each with their own portal and permissions.</dd></div>
+                    <div data-aos="fade-up"><dt>Key features</dt><dd>Appointment booking with double-booking prevention, live queue position, digital prescriptions and an admin dashboard.</dd></div>
+                    <div data-aos="fade-up"><dt>Technical implementation</dt><dd>React, Node.js, Express and MongoDB, with JWT login, role-based access control and Socket.IO for real-time updates.</dd></div>
+                    <div data-aos="fade-up"><dt>My contribution</dt><dd>Built the system: secured APIs, doctor and patient modules, the booking flow, the real-time queue and the role-based dashboards.</dd></div>
+                    <div data-aos="fade-up"><dt>What it demonstrates</dt><dd>Turning a multi-role operational process into clear rules, permissions and working software.</dd></div>
+                </dl>
+
+                <div class="flow-block">
+                    <h4 data-aos="fade-up">How one hospital visit moves through MediFlow</h4>
+                    <div class="flow" id="flow">
+                        <svg class="flow-lines" aria-hidden="true"></svg>
+                        <div class="flow-lanes" aria-hidden="true"><span>Patient</span><span>System</span><span>Doctor</span><span>Admin</span></div>
+                        <ol class="flow-steps">
+                            <li data-lane="4"><b>Admin</b>Sets up departments and doctors</li>
+                            <li data-lane="1"><b>Patient</b>Chooses a department, doctor, date and slot</li>
+                            <li data-lane="2"><b>System</b>Checks the slot to prevent a double booking</li>
+                            <li data-lane="1"><b>Patient</b>Follows their queue position live</li>
+                            <li data-lane="3"><b>Doctor</b>Reviews history and starts the consultation</li>
+                            <li data-lane="3"><b>Doctor</b>Issues a digital prescription</li>
+                            <li data-lane="2"><b>System</b>Notifies the patient of the update</li>
+                            <li data-lane="1"><b>Patient</b>Downloads the prescription as a PDF</li>
+                            <li data-lane="4"><b>Admin</b>Oversees all appointments from the dashboard</li>
+                        </ol>
                     </div>
                 </div>
+            </article>
 
-                <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="portfolio-image">
-                        <img src="travel.jpg" alt="Bontrip">
-                        <div class="portfolio-overlay">
-                            <h3>BonTrip — Travel Booking Website</h3>
-                            <p>A fully responsive travel booking site with an interactive trip-booking modal and dynamic destination selection, built with HTML5, CSS3, and JavaScript.</p>
-                            <a href="https://yuvasri494.github.io/travel-Bontrips/" target="_blank" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Project
-                            </a>
+            <!-- Other projects -->
+            <div class="project-stack">
+                <article class="project-card">
+                    <div class="project-media"><img src="rural-ai.png" alt="Rural Healthcare AI Assistant home screen with symptom, language and emergency options" loading="lazy" class="fit"></div>
+                    <div class="project-body">
+                        <h3>Rural Healthcare AI Assistant</h3>
+                        <p class="project-overview">A health guidance assistant in English, Hindi and Tamil, built at an IBM hackathon.</p>
+                        <dl>
+                            <div><dt>Business problem</dt><dd>Basic health guidance is hard to reach where internet access is limited and English is not the first language.</dd></div>
+                            <div><dt>Target users</dt><dd>Rural communities, and clinics or kiosks that serve them.</dd></div>
+                            <div><dt>Key features</dt><dd>Symptom lookup, language switching and an emergency option.</dd></div>
+                            <div><dt>Technical implementation</dt><dd>Python and Flask, with fuzzy matching over a CSV knowledge base.</dd></div>
+                            <div><dt>My contribution</dt><dd>Designed the symptom and severity knowledge base and built the assistant.</dd></div>
+                            <div><dt>What it demonstrates</dt><dd>Designing around real user constraints: language, access and safety.</dd></div>
+                        </dl>
+                        <div class="project-links">
+                            <a href="https://yuvasri494.github.io/rural-healthcare-ai-agent/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a>
+                            <a href="https://github.com/Yuvasri494/rural-healthcare-ai-agent" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="portfolio-image">
-                        <img src="jewel.jpg" alt="Jewellery Boutique">
-                        <div class="portfolio-overlay">
-                            <h3>Jewellery Boutique — E-Commerce Frontend</h3>
-                            <p>A responsive jewellery e-commerce storefront with product catalog, category filters, and add-to-cart UI, built with HTML5, CSS3, and JavaScript.</p>
-                            <a href="https://yuvasri494.github.io/jewllery/" target="_blank" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Project
-                            </a>
+                <article class="project-card">
+                    <div class="project-media"><img src="travel.jpg" alt="Illustrated globe with landmarks and aircraft, the BonTrip project artwork" loading="lazy"></div>
+                    <div class="project-body">
+                        <h3>BonTrip</h3>
+                        <p class="project-overview">A responsive travel website that takes visitors from browsing destinations to requesting a trip.</p>
+                        <dl>
+                            <div><dt>Business problem</dt><dd>A travel agency needs visitors to find a destination and start a booking without leaving the page.</dd></div>
+                            <div><dt>Target users</dt><dd>Travellers comparing destinations on a phone or computer.</dd></div>
+                            <div><dt>Key features</dt><dd>Destination gallery, trip-booking window and contact form.</dd></div>
+                            <div><dt>Technical implementation</dt><dd>HTML5, CSS3 and vanilla JavaScript with client-side form handling.</dd></div>
+                            <div><dt>My contribution</dt><dd>Converted the full design into a responsive site and built the booking interaction.</dd></div>
+                            <div><dt>What it demonstrates</dt><dd>Mapping a customer journey into a simple interface.</dd></div>
+                        </dl>
+                        <div class="project-links">
+                            <a href="https://yuvasri494.github.io/travel-Bontrips/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a>
+                            <a href="https://github.com/Yuvasri494/travel-Bontrips" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="400">
-                    <div class="portfolio-image">
-                        <img src="rural-ai.png" alt="Rural Healthcare AI Assistant">
-                        <div class="portfolio-overlay">
-                            <h3>Rural Healthcare AI Assistant</h3>
-                            <p>A multilingual (English, Hindi, Tamil) health guidance assistant with a self-designed symptom and severity knowledge base, built at an IBM hackathon to support rural healthcare access.</p>
-                            <a href="https://yuvasri494.github.io/rural-healthcare-ai-agent/" target="_blank" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Project
-                            </a>
+                <article class="project-card">
+                    <div class="project-media"><img src="jewel.jpg" alt="Jewellery Boutique home page showing a gold necklace collection" loading="lazy" class="focus-right"></div>
+                    <div class="project-body">
+                        <h3>Jewellery Boutique</h3>
+                        <p class="project-overview">The storefront of an online jewellery shop, from catalogue to cart.</p>
+                        <dl>
+                            <div><dt>Business problem</dt><dd>A boutique needs to present its collection online so shoppers can narrow down what they want.</dd></div>
+                            <div><dt>Target users</dt><dd>Online shoppers looking for jewellery by category.</dd></div>
+                            <div><dt>Key features</dt><dd>Product catalogue, category filters and add-to-cart interface.</dd></div>
+                            <div><dt>Technical implementation</dt><dd>HTML5, CSS3 and JavaScript, frontend only.</dd></div>
+                            <div><dt>My contribution</dt><dd>Developed the responsive storefront with a consistent catalogue and cart design.</dd></div>
+                            <div><dt>What it demonstrates</dt><dd>Understanding how e-commerce screens support a buying decision.</dd></div>
+                        </dl>
+                        <div class="project-links">
+                            <a href="https://yuvasri494.github.io/jewllery/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a>
+                            <a href="https://github.com/Yuvasri494/jewllery" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skill" class="skills-section">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">My Skills</h2>
-            <div class="skills-container">
-                <div class="technical-skills" data-aos="fade-right">
-                    <h3>Technical Skills</h3>
-
-                    <div class="skill-tag-group">
-                        <h4>Frontend</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">React.js</span>
-                            <span class="skill-tag">JavaScript (ES6+)</span>
-                            <span class="skill-tag">HTML5</span>
-                            <span class="skill-tag">CSS3</span>
-                            <span class="skill-tag">Bootstrap</span>
-                            <span class="skill-tag">Tailwind CSS</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-tag-group">
-                        <h4>Backend</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Node.js</span>
-                            <span class="skill-tag">Express.js</span>
-                            <span class="skill-tag">REST APIs</span>
-                            <span class="skill-tag">JWT Auth</span>
-                            <span class="skill-tag">Socket.IO</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-tag-group">
-                        <h4>Database & Tools</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">MongoDB</span>
-                            <span class="skill-tag">Mongoose</span>
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">GitHub</span>
-                            <span class="skill-tag">Figma</span>
-                            <span class="skill-tag">Postman</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="professional-skills" data-aos="fade-left">
-                    <h3>Professional Skills</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Communication</span>
-                        <span class="skill-tag">Team Work</span>
-                        <span class="skill-tag">Creativity</span>
-                        <span class="skill-tag">Problem Solving</span>
-                        <span class="skill-tag">Critical Thinking</span>
-                    </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
@@ -321,27 +362,106 @@
     <!-- Achievements Section -->
     <section id="achievements" class="achievements-section">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Achievements</h2>
-            <div class="achievements-grid">
-                <div class="achievement-card" data-aos="fade-up" data-aos-delay="100">
-                    <i class="fas fa-trophy"></i>
-                    <h3>Top 50 Winner</h3>
-                    <p>CyborgDB Hackathon 2025 — ranked in Top 50 individually out of 1,300+ global participants</p>
+            <h2 class="section-title" data-aos="fade-up">Leadership and achievements</h2>
+            <ul class="achievements">
+                <li class="achievement" data-aos="fade-up">
+                    <p class="achievement-mark">Team Lead</p>
+                    <div>
+                        <h3>GDGoC Technical Team Lead, 2025</h3>
+                        <p>Led the technical team of Google Developer Groups on Campus.</p>
+                    </div>
+                    <p class="achievement-shows"><b>Demonstrates</b> Technical leadership and taking responsibility for a team</p>
+                </li>
+                <li class="achievement" data-aos="fade-up">
+                    <p class="achievement-mark">Top 50</p>
+                    <div>
+                        <h3>GhostWallet, CyborgDB Hackathon 2025</h3>
+                        <p>Ranked in the global Top 50 as an individual participant.</p>
+                    </div>
+                    <p class="achievement-shows"><b>Demonstrates</b> Independent technical contribution under time pressure</p>
+                </li>
+                <li class="achievement" data-aos="fade-up">
+                    <p class="achievement-mark">IEEE</p>
+                    <div>
+                        <h3>Published research, Document 11507731</h3>
+                        <p>Co-authored and presented a paper on using machine learning to detect forged documents. <a href="https://ieeexplore.ieee.org/document/11507731" target="_blank" rel="noopener">Read it on IEEE Xplore</a></p>
+                    </div>
+                    <p class="achievement-shows"><b>Demonstrates</b> Structured research, documentation and clear presentation</p>
+                </li>
+                <li class="achievement" data-aos="fade-up">
+                    <p class="achievement-mark">2nd Prize</p>
+                    <div>
+                        <h3>Xploreathon 2025</h3>
+                        <p>Won second prize in the hackathon.</p>
+                    </div>
+                    <p class="achievement-shows"><b>Demonstrates</b> Problem solving and delivering a solution to a deadline</p>
+                </li>
+                <li class="achievement" data-aos="fade-up">
+                    <p class="achievement-mark">Coordinator</p>
+                    <div>
+                        <h3>GRT TEXPO 2024</h3>
+                        <p>Coordinated the paper presentation event.</p>
+                    </div>
+                    <p class="achievement-shows"><b>Demonstrates</b> Event management, coordination and communication</p>
+                </li>
+            </ul>
+            <p class="achievements-note" data-aos="fade-up">I have also taken part in other technical team activities and events, which built my teamwork and confidence in front of a group.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skill" class="skills-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Skills</h2>
+            <div class="skill-filter" role="group" aria-label="Highlight skills by level" data-aos="fade-up">
+                <button type="button" class="active" data-filter="all" aria-pressed="true">All skills</button>
+                <button type="button" class="level level-hands" data-filter="hands" aria-pressed="false">Hands-on</button>
+                <button type="button" class="level level-working" data-filter="working" aria-pressed="false">Working knowledge</button>
+                <button type="button" class="level level-learning" data-filter="learning" aria-pressed="false">Learning</button>
+            </div>
+            <div class="skills-container">
+                <div class="skill-row" data-aos="fade-up">
+                    <h3>Technical</h3>
+                    <ul class="skill-tags">
+                        <li class="skill-tag" data-level="hands">React.js</li>
+                        <li class="skill-tag" data-level="hands">JavaScript</li>
+                        <li class="skill-tag" data-level="hands">HTML</li>
+                        <li class="skill-tag" data-level="hands">CSS</li>
+                        <li class="skill-tag" data-level="hands">Bootstrap</li>
+                        <li class="skill-tag" data-level="hands">REST APIs</li>
+                        <li class="skill-tag" data-level="hands">MongoDB</li>
+                    </ul>
                 </div>
-                <div class="achievement-card" data-aos="fade-up" data-aos-delay="200">
-                    <i class="fas fa-medal"></i>
-                    <h3>2nd Prize</h3>
-                    <p>National Cybersecurity Hackathon, GRT TEXPO'25</p>
+                <div class="skill-row" data-aos="fade-up">
+                    <h3>Business &amp; Analysis</h3>
+                    <ul class="skill-tags">
+                        <li class="skill-tag" data-level="working">SDLC</li>
+                        <li class="skill-tag" data-level="learning">Business Analysis Fundamentals</li>
+                        <li class="skill-tag" data-level="learning">Requirement Gathering</li>
+                        <li class="skill-tag" data-level="learning">BRD</li>
+                        <li class="skill-tag" data-level="learning">FRD</li>
+                        <li class="skill-tag" data-level="learning">User Stories</li>
+                        <li class="skill-tag" data-level="learning">Use Cases</li>
+                        <li class="skill-tag" data-level="learning">ERP and CRM Fundamentals</li>
+                    </ul>
                 </div>
-                <div class="achievement-card" data-aos="fade-up" data-aos-delay="300">
-                    <i class="fas fa-users"></i>
-                    <h3>Technical Team Lead</h3>
-                    <p>Google Developer Groups on Campus (GDGoC)</p>
+                <div class="skill-row" data-aos="fade-up">
+                    <h3>Data &amp; Reporting</h3>
+                    <ul class="skill-tags">
+                        <li class="skill-tag" data-level="working">MS Excel</li>
+                        <li class="skill-tag" data-level="working">SQL</li>
+                        <li class="skill-tag" data-level="working">Data Handling</li>
+                        <li class="skill-tag" data-level="working">Reporting</li>
+                        <li class="skill-tag" data-level="working">Data Validation</li>
+                    </ul>
                 </div>
-                <div class="achievement-card" data-aos="fade-up" data-aos-delay="400">
-                    <i class="fas fa-book"></i>
-                    <h3>Published IEEE Author</h3>
-                    <p>Presented a research paper on an ML-based document auto-verification system</p>
+                <div class="skill-row" data-aos="fade-up">
+                    <h3>Tools</h3>
+                    <ul class="skill-tags">
+                        <li class="skill-tag" data-level="hands">GitHub</li>
+                        <li class="skill-tag" data-level="hands">Figma</li>
+                        <li class="skill-tag" data-level="working">MS Office</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -350,764 +470,289 @@
     <!-- Contact Section -->
     <section id="contact" class="contact-section">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <h2 class="section-title" data-aos="fade-up">Let's talk</h2>
             <div class="contact-content">
-                <div class="contact-info" data-aos="fade-right">
-                    <h3>Let's Connect!</h3>
-                    <p>Have a project in mind or just want to chat? Feel free to reach out!</p>
-                    
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <strong>Email</strong>
-                                <p>yuvas5466@gmail.com</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <strong>Phone</strong>
-                                <p>7904414424</p>
-                            </div>
-                        </div>
+                <div class="contact-info" data-aos="fade-up">
+                    <p class="contact-lead">I am looking for a role where technical understanding and business thinking meet.</p>
+                    <ul class="roles" aria-label="Roles I am interested in">
+                        <li>Junior or Associate Business Analyst</li>
+                        <li>Product Operations Associate</li>
+                        <li>IT Implementation Associate</li>
+                        <li>ERP/CRM Functional Consultant Trainee</li>
+                        <li>Technical Customer Success Associate</li>
+                        <li>IT Project Coordinator</li>
+                    </ul>
+                    <a href="Yuvasri.pdf" download class="btn-primary"><i class="fas fa-download" aria-hidden="true"></i> Download Resume</a>
+                    <div class="contact-links">
+                        <a href="mailto:yuvas5466@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> yuvas5466@gmail.com</a>
+                        <a href="https://www.linkedin.com/in/yuvasri-govindarajan-530a65294" target="_blank" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                        <a href="https://github.com/Yuvasri494" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                     </div>
-
-                    <div class="social-links">
-                        <a href="https://github.com/Yuvasri494" target="_blank" class="social-link" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.instagram.com/yuvasri_govindarajan" target="_blank" class="social-link" aria-label="Instagram">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/yuvasri-govindarajan-530a65294" target="_blank" class="social-link" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                    </div>
-
-                    <a href="Yuvasri.pdf" download class="btn-primary download-btn">
-                        <i class="fas fa-download"></i> Download CV
-                    </a>
                 </div>
 
-                <div class="contact-form" data-aos="fade-left">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" name="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" name="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
-                        </div>
-                        <button type="submit" class="btn-primary submit-btn">
-                            Send Message <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </form>
-                </div>
+                <form id="contactForm" class="contact-form" data-aos="fade-up">
+                    <div class="form-group">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-secondary submit-btn"><i class="fas fa-paper-plane" aria-hidden="true"></i> Write email</button>
+                    <p class="form-note" id="formNote" role="status">This opens your email app with the message filled in.</p>
+                </form>
             </div>
         </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2026 Yuvasri. Crafted with <i class="fas fa-heart"></i> and lots of coffee ☕</p>
+        <p>&copy; 2026 Yuvasri G</p>
+        <a href="#home">Back to top <i class="fas fa-arrow-up" aria-hidden="true"></i></a>
     </footer>
 
-    <style>
-        .skill-tag-group { margin-bottom: 20px; }
-        .skill-tag-group h4 { margin-bottom: 10px; font-size: 0.95rem; opacity: 0.8; }
-        .skill-tags { display: flex; flex-wrap: wrap; gap: 10px; }
-        .skill-tag {
-            display: inline-block;
-            padding: 8px 16px;
-            border-radius: 20px;
-            background: rgba(0, 245, 255, 0.1);
-            border: 1px solid var(--primary, #00f5ff);
-            color: var(--primary, #00f5ff);
-            font-size: 0.9rem;
-            font-weight: 500;
-        }
-        .achievements-section { padding: 80px 0; }
-        .achievements-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 25px;
-            margin-top: 30px;
-        }
-        .achievement-card {
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(0,245,255,0.2);
-            border-radius: 12px;
-            padding: 30px 20px;
-            text-align: center;
-            transition: transform 0.3s ease;
-        }
-        .achievement-card:hover { transform: translateY(-8px); }
-        .achievement-card i { font-size: 2rem; color: var(--primary, #00f5ff); margin-bottom: 15px; }
-        .achievement-card h3 { font-size: 1.1rem; margin-bottom: 10px; }
-        .achievement-card p { font-size: 0.9rem; opacity: 0.85; }
-    </style>
-
     <script>
-// ===== CUSTOM CURSOR =====
-const cursorDot = document.querySelector('.cursor-dot');
-const cursorOutline = document.querySelector('.cursor-outline');
+const $ = (s, root = document) => root.querySelector(s);
+const $$ = (s, root = document) => [...root.querySelectorAll(s)];
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
+const clamp = (n, min = 0, max = 1) => Math.min(max, Math.max(min, n));
 
-window.addEventListener('mousemove', (e) => {
-    const posX = e.clientX;
-    const posY = e.clientY;
-    
-    cursorDot.style.left = `${posX}px`;
-    cursorDot.style.top = `${posY}px`;
-    
-    cursorOutline.animate({
-        left: `${posX}px`,
-        top: `${posY}px`
-    }, { duration: 500, fill: 'forwards' });
-});
+// ===== MOBILE MENU =====
+const hamburger = $('#hamburger');
+const navMenu = $('#navMenu');
 
-// Cursor hover effect on links and buttons
-document.querySelectorAll('a, button').forEach(el => {
-    el.addEventListener('mouseenter', () => {
-        cursorOutline.style.transform = 'scale(1.5)';
-        cursorOutline.style.borderColor = 'var(--secondary)';
-    });
-    el.addEventListener('mouseleave', () => {
-        cursorOutline.style.transform = 'scale(1)';
-        cursorOutline.style.borderColor = 'var(--primary)';
-    });
-});
-
-// ===== PARTICLES ANIMATION =====
-const canvas = document.getElementById('particles');
-const ctx = canvas.getContext('2d');
-
-canvas.width = window.innerWidth;
-canvas.height = window.innerHeight;
-
-let particlesArray = [];
-const numberOfParticles = 100;
-
-class Particle {
-    constructor() {
-        this.x = Math.random() * canvas.width;
-        this.y = Math.random() * canvas.height;
-        this.size = Math.random() * 2 + 1;
-        this.speedX = Math.random() * 1 - 0.5;
-        this.speedY = Math.random() * 1 - 0.5;
-    }
-    
-    update() {
-        this.x += this.speedX;
-        this.y += this.speedY;
-        
-        if (this.x > canvas.width || this.x < 0) {
-            this.speedX = -this.speedX;
-        }
-        if (this.y > canvas.height || this.y < 0) {
-            this.speedY = -this.speedY;
-        }
-    }
-    
-    draw() {
-        ctx.fillStyle = 'rgba(0, 245, 255, 0.5)';
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        ctx.fill();
-    }
+function setMenu(open) {
+    hamburger.classList.toggle('active', open);
+    navMenu.classList.toggle('active', open);
+    hamburger.setAttribute('aria-expanded', open);
 }
-
-function init() {
-    particlesArray = [];
-    for (let i = 0; i < numberOfParticles; i++) {
-        particlesArray.push(new Particle());
-    }
-}
-
-function connectParticles() {
-    for (let i = 0; i < particlesArray.length; i++) {
-        for (let j = i; j < particlesArray.length; j++) {
-            const dx = particlesArray[i].x - particlesArray[j].x;
-            const dy = particlesArray[i].y - particlesArray[j].y;
-            const distance = Math.sqrt(dx * dx + dy * dy);
-            
-            if (distance < 120) {
-                ctx.strokeStyle = `rgba(0, 245, 255, ${1 - distance / 120})`;
-                ctx.lineWidth = 0.5;
-                ctx.beginPath();
-                ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
-                ctx.lineTo(particlesArray[j].x, particlesArray[j].y);
-                ctx.stroke();
-            }
-        }
-    }
-}
-
-function animate() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    
-    particlesArray.forEach(particle => {
-        particle.update();
-        particle.draw();
-    });
-    
-    connectParticles();
-    requestAnimationFrame(animate);
-}
-
-init();
-animate();
-
-window.addEventListener('resize', () => {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-    init();
+hamburger.addEventListener('click', () => setMenu(!navMenu.classList.contains('active')));
+$$('a', navMenu).forEach(a => a.addEventListener('click', () => setMenu(false)));
+document.addEventListener('click', e => {
+    if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) setMenu(false);
+});
+document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') setMenu(false);
 });
 
-// ===== HAMBURGER MENU =====
-const hamburger = document.getElementById('hamburger');
-const navMenu = document.getElementById('navMenu');
-const navLinks = document.querySelectorAll('.nav-link');
-
-hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    navMenu.classList.toggle('active');
-});
-
-navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-        hamburger.classList.remove('active');
-        navMenu.classList.remove('active');
-    });
-});
-
-// Close menu when clicking outside
-document.addEventListener('click', (e) => {
-    if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
-        hamburger.classList.remove('active');
-        navMenu.classList.remove('active');
-    }
-});
-
-// ===== TYPING EFFECT =====
-const typedText = document.querySelector('.typed-text');
-const words = ['Yuvasri', 'a Developer', 'a Designer', 'an Innovator'];
-let wordIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
-
-function type() {
-    const currentWord = words[wordIndex];
-    
-    if (isDeleting) {
-        typedText.textContent = currentWord.substring(0, charIndex - 1);
-        charIndex--;
-    } else {
-        typedText.textContent = currentWord.substring(0, charIndex + 1);
-        charIndex++;
-    }
-    
-    if (!isDeleting && charIndex === currentWord.length) {
-        isDeleting = true;
-        setTimeout(type, 2000);
-    } else if (isDeleting && charIndex === 0) {
-        isDeleting = false;
-        wordIndex = (wordIndex + 1) % words.length;
-        setTimeout(type, 500);
-    } else {
-        setTimeout(type, isDeleting ? 50 : 100);
-    }
-}
-
-// Start typing effect after page load
-window.addEventListener('load', () => {
-    setTimeout(type, 1000);
-});
-
-// ===== TABS FUNCTIONALITY =====
-const tabBtns = document.querySelectorAll('.tab-btn');
-const tabContents = document.querySelectorAll('.tab-content');
-
-tabBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-        const targetTab = btn.getAttribute('data-tab');
-        
-        // Remove active class from all buttons and contents
-        tabBtns.forEach(b => b.classList.remove('active'));
-        tabContents.forEach(c => c.classList.remove('active'));
-        
-        // Add active class to clicked button and corresponding content
-        btn.classList.add('active');
-        document.getElementById(targetTab).classList.add('active');
-    });
-});
-
-// ===== SCROLL ANIMATIONS =====
-const observerOptions = {
-    threshold: 0.2,
-    rootMargin: '0px'
-};
-
-const observer = new IntersectionObserver((entries) => {
+// ===== ACTIVE NAV LINK =====
+const sectionObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
-            observer.unobserve(entry.target);
-        }
+        if (!entry.isIntersecting) return;
+        $$('.nav-link').forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+        });
     });
-}, observerOptions);
+}, { rootMargin: '-45% 0px -54% 0px' });
+$$('section[id]').forEach(s => sectionObserver.observe(s));
 
-// Observe all sections
-document.querySelectorAll('section > .container').forEach(el => {
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(50px)';
-    el.style.transition = 'all 0.8s ease';
-    observer.observe(el);
-});
+// ===== REVEAL ON SCROLL =====
+const revealObserver = new IntersectionObserver(entries => {
+    let order = 0;
+    entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.style.transitionDelay = (order++ * 90) + 'ms';
+        entry.target.classList.add('aos-animate');
+        revealObserver.unobserve(entry.target);
+    });
+}, { rootMargin: '0px 0px -10% 0px' });
+$$('[data-aos]').forEach(el => revealObserver.observe(el));
 
-// ===== NAVBAR SCROLL EFFECT =====
+// ===== WORDS THAT LIGHT UP AS YOU SCROLL =====
+const statement = $('[data-words]');
+statement.innerHTML = statement.textContent.trim().split(/\s+/).map(w => `<span>${w}</span>`).join(' ');
+const words = $$('span', statement);
+
+// ===== MEDIFLOW PROCESS MAP =====
+const flow = $('#flow');
+const flowSvg = $('.flow-lines');
+const flowSteps = $$('.flow-steps li');
+let flowPaths = [];
+
+function drawFlow() {
+    const box = flow.getBoundingClientRect();
+    const at = flowSteps.map(li => {
+        const r = li.getBoundingClientRect();
+        return { x: r.left - box.left + r.width / 2, half: r.width / 2, top: r.top - box.top, bottom: r.bottom - box.top };
+    });
+    flowSvg.innerHTML = at.slice(1).map((b, i) => {
+        const a = at[i];
+        const dx = b.x - a.x;
+        const mid = (a.bottom + b.top) / 2;
+        const r = Math.min(12, (b.top - a.bottom) / 2);
+        const s = Math.sign(dx);
+        const d = b.top < a.bottom
+            ? `M${a.x + s * a.half} ${(a.top + a.bottom) / 2}H${b.x - s * b.half}`
+            : Math.abs(dx) < 2
+            ? `M${a.x} ${a.bottom}V${b.top}`
+            : `M${a.x} ${a.bottom}V${mid - r}Q${a.x} ${mid} ${a.x + s * r} ${mid}H${b.x - s * r}Q${b.x} ${mid} ${b.x} ${mid + r}V${b.top}`;
+        return `<path class="track" d="${d}"/><path class="draw" pathLength="1" d="${d}"/>`;
+    }).join('');
+    flowPaths = $$('.draw', flowSvg);
+}
+
+// ===== SCROLL-LINKED ANIMATION =====
+const root = document.documentElement;
+const navbar = $('.navbar');
+const heroImage = $('.hero-image');
+const pillarWrap = $('.pillars');
+const featureShot = $('.feature-shot');
+const timeline = $('.timeline');
+const cards = $$('.project-card');
+const wide = matchMedia('(min-width: 1025px)');
+const stacked = matchMedia('(min-width: 1025px) and (min-height: 760px)');
 let lastScroll = 0;
-const navbar = document.querySelector('.navbar');
+let ticking = false;
 
-window.addEventListener('scroll', () => {
-    const currentScroll = window.pageYOffset;
-    
-    if (currentScroll <= 0) {
-        navbar.style.boxShadow = 'none';
-    } else {
-        navbar.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.5)';
-    }
-    
-    // Hide/show navbar on scroll
-    if (currentScroll > lastScroll && currentScroll > 100) {
-        navbar.style.transform = 'translateY(-100%)';
-    } else {
-        navbar.style.transform = 'translateY(0)';
-    }
-    
-    lastScroll = currentScroll;
-});
-
-// ===== SMOOTH SCROLL WITH OFFSET =====
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const targetId = this.getAttribute('href');
-        
-        if (targetId === '#' || targetId === '#home') {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-            return;
-        }
-        
-        const targetElement = document.querySelector(targetId);
-        if (targetElement) {
-            const navbarHeight = document.querySelector('.navbar').offsetHeight;
-            const offsetTop = targetElement.offsetTop - navbarHeight - 20;
-            
-            window.scrollTo({
-                top: offsetTop,
-                behavior: 'smooth'
-            });
-        }
-    });
-});
-
-// ===== ACTIVE NAV LINK ON SCROLL =====
-const sections = document.querySelectorAll('section[id]');
-
-function highlightNavLink() {
-    const scrollY = window.pageYOffset;
-    
-    sections.forEach(section => {
-        const sectionHeight = section.offsetHeight;
-        const sectionTop = section.offsetTop - 100;
-        const sectionId = section.getAttribute('id');
-        
-        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-            document.querySelectorAll('.nav-link').forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === `#${sectionId}`) {
-                    link.classList.add('active');
-                }
-            });
-        }
-    });
+// 0 when the element's top reaches `from` (share of screen height), 1 when it reaches `to`
+function enter(el, from, to) {
+    const vh = innerHeight;
+    return clamp((vh * from - el.getBoundingClientRect().top) / (vh * (from - to)));
+}
+// 0 to 1 as a line at `at` of the screen travels through the whole element
+function through(el, at) {
+    const r = el.getBoundingClientRect();
+    return clamp((innerHeight * at - r.top) / r.height);
 }
 
-window.addEventListener('scroll', highlightNavLink);
+function onScroll() {
+    ticking = false;
+    const y = scrollY;
+    const max = root.scrollHeight - innerHeight;
+    root.style.setProperty('--page', max > 0 ? y / max : 0);
 
-// ===== PARALLAX EFFECT =====
-window.addEventListener('scroll', () => {
-    const scrolled = window.pageYOffset;
-    const parallaxElements = document.querySelectorAll('.hero-image, .about-image');
-    
-    parallaxElements.forEach(el => {
-        const speed = 0.5;
-        el.style.transform = `translateY(${scrolled * speed}px)`;
+    navbar.classList.toggle('scrolled', y > 20);
+    const menuOpen = navMenu.classList.contains('active');
+    if (Math.abs(y - lastScroll) > 6) {
+        navbar.classList.toggle('hidden', y > lastScroll && y > 200 && !menuOpen);
+        lastScroll = y;
+    }
+
+    // These show progress, so they run even with reduced motion
+    const f = through(flow, 0.72) * flowSteps.length;
+    flowSteps.forEach((li, i) => li.classList.toggle('on', reduceMotion || f > i + 0.15));
+    flowPaths.forEach((p, i) => { p.style.strokeDashoffset = reduceMotion ? 0 : 1 - clamp(f - i - 0.35); });
+    timeline.style.setProperty('--p', reduceMotion ? 1 : through(timeline, 0.7));
+
+    if (reduceMotion) return;
+
+    if (y < innerHeight) heroImage.style.setProperty('--p', y / innerHeight);
+
+    const lit = enter(statement, 0.85, 0.35) * words.length;
+    words.forEach((w, i) => { w.style.opacity = 0.2 + 0.8 * clamp(lit - i); });
+
+    pillarWrap.style.setProperty('--fan', wide.matches ? 1 - enter(pillarWrap, 0.95, 0.4) : 0);
+    featureShot.style.setProperty('--tilt', 1 - enter(featureShot, 1, 0.3));
+
+    cards.forEach((card, i) => {
+        const next = cards[i + 1];
+        card.style.setProperty('--under', stacked.matches && next ? enter(next, 0.9, 0.12) : 0);
     });
+}
+function requestTick() {
+    if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(onScroll);
+    }
+}
+addEventListener('scroll', requestTick, { passive: true });
+new ResizeObserver(() => { drawFlow(); requestTick(); }).observe(flow);
+addEventListener('resize', requestTick);
+drawFlow();
+onScroll();
+
+// ===== SKILL LEVELS =====
+const levelNames = { hands: 'hands-on', working: 'working knowledge', learning: 'learning' };
+$$('.skill-tag').forEach(tag => {
+    tag.insertAdjacentHTML('beforeend', `<span class="sr-only"> (${levelNames[tag.dataset.level]})</span>`);
 });
+const filterButtons = $$('.skill-filter button');
+filterButtons.forEach(btn => btn.addEventListener('click', () => {
+    filterButtons.forEach(b => {
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-pressed', b === btn);
+    });
+    $$('.skill-tag').forEach(tag => {
+        tag.classList.toggle('dim', btn.dataset.filter !== 'all' && tag.dataset.level !== btn.dataset.filter);
+    });
+}));
 
-// ===== FORM SUBMISSION =====
-const contactForm = document.getElementById('contactForm');
-
-contactForm.addEventListener('submit', (e) => {
+// ===== CONTACT FORM (opens the visitor's email app) =====
+$('#contactForm').addEventListener('submit', e => {
     e.preventDefault();
-    
-    // Get form data
-    const formData = new FormData(contactForm);
-    const data = Object.fromEntries(formData);
-    
-    // Show success message (you can replace this with actual form submission)
-    showNotification('Message sent successfully! 🎉', 'success');
-    
-    // Reset form
-    contactForm.reset();
+    const data = new FormData(e.target);
+    const subject = encodeURIComponent('Portfolio message from ' + data.get('name'));
+    const body = encodeURIComponent(data.get('message') + '\n\n' + data.get('name'));
+    location.href = `mailto:yuvas5466@gmail.com?subject=${subject}&body=${body}`;
+    $('#formNote').textContent = 'Press send in your email app to finish. If nothing opened, write to yuvas5466@gmail.com.';
 });
 
-// ===== NOTIFICATION SYSTEM =====
-function showNotification(message, type = 'success') {
-    // Create notification element
-    const notification = document.createElement('div');
-    notification.className = `notification ${type}`;
-    notification.innerHTML = `
-        <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
-        <span>${message}</span>
-    `;
-    
-    // Add styles
-    Object.assign(notification.style, {
-        position: 'fixed',
-        top: '100px',
-        right: '20px',
-        background: type === 'success' ? 'var(--primary)' : 'var(--secondary)',
-        color: 'var(--dark)',
-        padding: '20px 30px',
-        borderRadius: '10px',
-        display: 'flex',
-        alignItems: 'center',
-        gap: '15px',
-        fontSize: '1rem',
-        fontWeight: '600',
-        zIndex: '10000',
-        boxShadow: '0 10px 30px rgba(0, 0, 0, 0.3)',
-        animation: 'slideInRight 0.5s ease',
-        maxWidth: '400px'
+// ===== CUSTOM CURSOR =====
+if (finePointer && !reduceMotion) {
+    const dot = $('.cursor-dot');
+    const ring = $('.cursor-outline');
+    addEventListener('mousemove', e => {
+        root.classList.add('has-cursor');
+        const to = `translate(${e.clientX}px, ${e.clientY}px)`;
+        dot.style.transform = to;
+        ring.animate({ transform: to }, { duration: 400, fill: 'forwards', easing: 'ease-out' });
+    }, { passive: true });
+    document.addEventListener('mouseover', e => {
+        ring.classList.toggle('big', !!e.target.closest('a, button'));
     });
-    
-    document.body.appendChild(notification);
-    
-    // Remove after 3 seconds
-    setTimeout(() => {
-        notification.style.animation = 'slideOutRight 0.5s ease';
-        setTimeout(() => {
-            notification.remove();
-        }, 500);
-    }, 3000);
 }
 
-// Add notification animations
-const style = document.createElement('style');
-style.textContent = `
-    @keyframes slideInRight {
-        from {
-            transform: translateX(400px);
-            opacity: 0;
-        }
-        to {
-            transform: translateX(0);
-            opacity: 1;
-        }
-    }
-    
-    @keyframes slideOutRight {
-        from {
-            transform: translateX(0);
-            opacity: 1;
-        }
-        to {
-            transform: translateX(400px);
-            opacity: 0;
-        }
-    }
-`;
-document.head.appendChild(style);
+// ===== PARTICLES =====
+const canvas = $('#particles');
+const ctx = canvas.getContext('2d');
+let particles = [];
+let canvasWidth = 0;
 
-// ===== SCROLL TO TOP BUTTON =====
-const scrollTopBtn = document.createElement('button');
-scrollTopBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';
-scrollTopBtn.className = 'scroll-top-btn';
-
-Object.assign(scrollTopBtn.style, {
-    position: 'fixed',
-    bottom: '30px',
-    right: '30px',
-    width: '50px',
-    height: '50px',
-    borderRadius: '50%',
-    background: 'linear-gradient(45deg, var(--primary), var(--secondary))',
-    color: 'var(--dark)',
-    border: 'none',
-    fontSize: '1.2rem',
-    cursor: 'pointer',
-    display: 'none',
-    alignItems: 'center',
-    justifyContent: 'center',
-    zIndex: '1000',
-    transition: 'all 0.3s ease',
-    boxShadow: '0 5px 20px rgba(0, 245, 255, 0.4)'
-});
-
-document.body.appendChild(scrollTopBtn);
-
-window.addEventListener('scroll', () => {
-    if (window.pageYOffset > 300) {
-        scrollTopBtn.style.display = 'flex';
-    } else {
-        scrollTopBtn.style.display = 'none';
-    }
-});
-
-scrollTopBtn.addEventListener('click', () => {
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-    });
-});
-
-scrollTopBtn.addEventListener('mouseenter', () => {
-    scrollTopBtn.style.transform = 'translateY(-5px) scale(1.1)';
-});
-
-scrollTopBtn.addEventListener('mouseleave', () => {
-    scrollTopBtn.style.transform = 'translateY(0) scale(1)';
-});
-
-// ===== IMAGE LAZY LOADING =====
-const images = document.querySelectorAll('img');
-const imageObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            const img = entry.target;
-            img.style.opacity = '0';
-            img.style.transition = 'opacity 0.5s ease';
-            
-            setTimeout(() => {
-                img.style.opacity = '1';
-            }, 100);
-            
-            observer.unobserve(img);
+function setupParticles() {
+    // Phones change height when the address bar hides, so only restart on a width change
+    if (innerWidth === canvasWidth) return;
+    canvasWidth = innerWidth;
+    canvas.width = innerWidth;
+    canvas.height = innerHeight;
+    particles = Array.from({ length: innerWidth < 768 ? 24 : 60 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 1.4 + 0.6,
+        vx: Math.random() * 0.4 - 0.2,
+        vy: Math.random() * 0.4 - 0.2
+    }));
+}
+function drawParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.lineWidth = 0.5;
+    ctx.fillStyle = 'rgba(0, 245, 255, 0.35)';
+    particles.forEach((p, i) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+        for (let j = i + 1; j < particles.length; j++) {
+            const d = Math.hypot(p.x - particles[j].x, p.y - particles[j].y);
+            if (d > 130) continue;
+            ctx.strokeStyle = `rgba(0, 245, 255, ${(1 - d / 130) * 0.3})`;
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.stroke();
         }
     });
-});
-
-images.forEach(img => imageObserver.observe(img));
-
-// ===== ANIMATE ON SCROLL (AOS) ALTERNATIVE =====
-const animateElements = document.querySelectorAll('[data-aos]');
-
-const animateObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            const delay = entry.target.getAttribute('data-aos-delay') || 0;
-            
-            setTimeout(() => {
-                entry.target.classList.add('aos-animate');
-            }, delay);
-            
-            animateObserver.unobserve(entry.target);
-        }
-    });
-}, {
-    threshold: 0.1
-});
-
-animateElements.forEach(el => {
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(50px)';
-    el.style.transition = 'all 0.8s ease';
-    animateObserver.observe(el);
-});
-
-// Add AOS animation class styles
-const aosStyle = document.createElement('style');
-aosStyle.textContent = `
-    .aos-animate {
-        opacity: 1 !important;
-        transform: translateY(0) !important;
-    }
-`;
-document.head.appendChild(aosStyle);
-
-// ===== PORTFOLIO CARD TILT EFFECT =====
-const portfolioCards = document.querySelectorAll('.portfolio-card');
-
-portfolioCards.forEach(card => {
-    card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        
-        const centerX = rect.width / 2;
-        const centerY = rect.height / 2;
-        
-        const rotateX = (y - centerY) / 10;
-        const rotateY = (centerX - x) / 10;
-        
-        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
-    });
-    
-    card.addEventListener('mouseleave', () => {
-        card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale(1)';
-    });
-});
-
-// ===== SERVICE CARD TILT EFFECT =====
-const serviceCards = document.querySelectorAll('.service-card');
-
-serviceCards.forEach(card => {
-    card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        
-        const centerX = rect.width / 2;
-        const centerY = rect.height / 2;
-        
-        const rotateX = (y - centerY) / 15;
-        const rotateY = (centerX - x) / 15;
-        
-        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-10px)`;
-    });
-    
-    card.addEventListener('mouseleave', () => {
-        card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
-    });
-});
-
-// ===== PRELOADER =====
-window.addEventListener('load', () => {
-    const preloader = document.createElement('div');
-    preloader.className = 'preloader';
-    preloader.innerHTML = `
-        <div class="loader">
-            <div class="spinner"></div>
-            <p>Loading...</p>
-        </div>
-    `;
-    
-    Object.assign(preloader.style, {
-        position: 'fixed',
-        top: '0',
-        left: '0',
-        width: '100%',
-        height: '100%',
-        background: 'var(--dark)',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        zIndex: '99999',
-        transition: 'opacity 0.5s ease'
-    });
-    
-    const loaderStyle = document.createElement('style');
-    loaderStyle.textContent = `
-        .loader {
-            text-align: center;
-        }
-        
-        .spinner {
-            width: 60px;
-            height: 60px;
-            border: 5px solid rgba(0, 245, 255, 0.2);
-            border-top-color: var(--primary);
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
-            margin: 0 auto 20px;
-        }
-        
-        @keyframes spin {
-            to { transform: rotate(360deg); }
-        }
-        
-        .loader p {
-            color: var(--primary);
-            font-size: 1.2rem;
-            font-weight: 600;
-        }
-    `;
-    document.head.appendChild(loaderStyle);
-    
-    // Remove preloader after a short delay
-    setTimeout(() => {
-        preloader.style.opacity = '0';
-        setTimeout(() => {
-            preloader.remove();
-        }, 500);
-    }, 1000);
-});
-
-// ===== CONSOLE GREETING =====
-console.log('%c👋 Hello Developer!', 'color: #00f5ff; font-size: 24px; font-weight: bold;');
-console.log('%cWelcome to Yuvasri\'s Portfolio', 'color: #ff00ea; font-size: 16px;');
-console.log('%cLike what you see? Let\'s collaborate!', 'color: #ffed4e; font-size: 14px;');
-console.log('%c📧 yuvas5466@gmail.com', 'color: #8892b0; font-size: 12px;');
-
-// ===== MOUSE TRAIL EFFECT =====
-const trail = [];
-const trailLength = 20;
-
-document.addEventListener('mousemove', (e) => {
-    trail.push({ x: e.clientX, y: e.clientY });
-    
-    if (trail.length > trailLength) {
-        trail.shift();
-    }
-    
-    // Create trail element
-    const trailDot = document.createElement('div');
-    trailDot.className = 'trail-dot';
-    Object.assign(trailDot.style, {
-        position: 'fixed',
-        width: '5px',
-        height: '5px',
-        borderRadius: '50%',
-        background: 'var(--primary)',
-        pointerEvents: 'none',
-        zIndex: '9998',
-        left: e.clientX + 'px',
-        top: e.clientY + 'px',
-        opacity: '0.6',
-        transition: 'all 0.3s ease'
-    });
-    
-    document.body.appendChild(trailDot);
-    
-    setTimeout(() => {
-        trailDot.style.opacity = '0';
-        trailDot.style.transform = 'scale(0)';
-        setTimeout(() => trailDot.remove(), 300);
-    }, 100);
-});
-
-// ===== INITIALIZE EVERYTHING =====
-document.addEventListener('DOMContentLoaded', () => {
-    console.log('Portfolio initialized! 🚀');
-    
-    // Set initial states
-    highlightNavLink();
-    
-    // Trigger initial animations
-    setTimeout(() => {
-        const heroElements = document.querySelectorAll('.hero-section [data-aos]');
-        heroElements.forEach(el => el.classList.add('aos-animate'));
-    }, 500);
-});
+    if (!reduceMotion) requestAnimationFrame(drawParticles);
+}
+setupParticles();
+drawParticles();
+addEventListener('resize', setupParticles);
     </script>
 </body>
 </html>
