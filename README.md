@@ -1,47 +1,21 @@
-# 🌟 Yuva's Personal Portfolio
+# Yuvasri G | Technology & Business Solutions
 
-Welcome to my personal portfolio website!  
-This project showcases my skills, projects, and achievements as a **Frontend Developer** with a passion for creating engaging, accessible, and visually appealing web experiences.
+Personal portfolio of a Computer Science Engineering graduate with a technical foundation, an interest in business analysis and product operations, and experience leading technical teams and events.
 
----
+**Live site:** https://yuvasri494.github.io/portfolio-yuva/
 
-## 📌 Features
+## What it covers
 
-- **Responsive Design** – Works seamlessly across desktop and mobile devices.  
-- **Animated Skills Section** – Technical skills with progress bars & circular indicators.  
-- **Smooth Scroll Animations** – Sections animate as you view them.  
-- **Projects Showcase** – Highlights my top development works.  
-- **Contact Form** – Easy way for visitors to connect with me.  
+- **Technology:** UI development, React, JavaScript, REST APIs, SQL and MongoDB
+- **Business and analysis:** business problems, requirements, workflows, ERP and CRM fundamentals
+- **Leadership and collaboration:** team lead, event coordination and presentation
+- **Projects:** MediFlow, Rural Healthcare Assistant and GhostWallet
 
----
+## Built with
 
-## 🛠️ Tech Stack
+HTML, CSS and JavaScript with no framework, hosted on GitHub Pages. It works on phones, and visitors who turn off animations get a still version.
 
-- **HTML5**  
-- **CSS3** (Animations, Flexbox, Grid)  
-- **JavaScript (ES6)**  
-- **Responsive Design** principles  
+## Contact
 
----
-
-## 🎯 Purpose
-
-This portfolio is designed to:  
-- Present my **skills and achievements** to recruiters & collaborators.  
-- Serve as a **central hub** for my projects and professional info.  
-- Demonstrate my **UI/UX design** and **frontend development** capabilities.
-
-  
-
-
----
-
-## 📬 Contact
-
-💌 Email: yuvas5466@gmail.com 
-💼 LinkedIn: (https://www.linkedin.com/in/yuvasri-govindarajan-530a65294/)  
- 
-
----
-
-
+- Email: yuvas5466@gmail.com
+- LinkedIn: https://www.linkedin.com/in/yuvasri-govindarajan-530a65294

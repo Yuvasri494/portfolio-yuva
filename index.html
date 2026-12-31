@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yuvasri G | Technology, Business Analysis, Product &amp; Project Operations</title>
-    <meta name="description" content="Yuvasri G is a Computer Science Engineering graduate and UI Developer with a strong technical foundation and an interest in business analysis, product operations and technology implementation.">
-    <meta name="keywords" content="Yuvasri G, Junior Business Analyst, Associate Business Analyst, Product Operations Associate, IT Implementation Associate, ERP CRM Functional Consultant Trainee, Technical Customer Success Associate, IT Project Coordinator, UI Developer, React, Computer Science Engineering, Chennai">
+    <title>Yuvasri G | Technology &amp; Business Solutions</title>
+    <meta name="description" content="Yuvasri G is a Computer Science Engineering graduate and UI Development Trainee with a strong technical foundation, an interest in business analysis and product operations, and experience leading technical teams and events.">
+    <meta name="keywords" content="Yuvasri G, Technology and Business Solutions, Computer Science Engineering graduate, UI Development, React, JavaScript, SQL, Business Analyst, Product Operations, IT Implementation, ERP, CRM, Project Coordinator, Technical Team Lead, Chennai">
     <meta name="author" content="Yuvasri G">
-    <meta name="theme-color" content="#0a0a0f">
+    <meta name="theme-color" content="#080911">
     <link rel="canonical" href="https://yuvasri494.github.io/portfolio-yuva/">
 
     <!-- Preview shown when the link is shared on LinkedIn, WhatsApp, etc. -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Yuvasri G | Technology, Business Analysis, Product &amp; Project Operations">
-    <meta property="og:description" content="Computer Science Engineering graduate connecting people, processes and technology to create practical solutions.">
+    <meta property="og:title" content="Yuvasri G | Technology &amp; Business Solutions">
+    <meta property="og:description" content="Computer Science Engineering graduate combining a technical foundation, a business mindset and team leadership.">
     <meta property="og:url" content="https://yuvasri494.github.io/portfolio-yuva/">
     <meta property="og:image" content="https://yuvasri494.github.io/portfolio-yuva/Untitled%20design%20(1).jpg">
     <meta property="og:image:alt" content="Portrait of Yuvasri G">
@@ -25,7 +25,7 @@
         "@type": "Person",
         "name": "Yuvasri G",
         "url": "https://yuvasri494.github.io/portfolio-yuva/",
-        "jobTitle": "UI Developer",
+        "jobTitle": "UI Development Trainee",
         "worksFor": { "@type": "Organization", "name": "Team Tweaks" },
         "alumniOf": { "@type": "CollegeOrUniversity", "name": "GRT Institute of Engineering and Technology" },
         "sameAs": [
@@ -38,721 +38,517 @@
     <link rel="icon" type="image/jpeg" href="log2%20.jpeg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&display=swap">
     <link rel="stylesheet" href="style.css">
-    <script>document.documentElement.classList.add('js');</script>
-    <script src="https://kit.fontawesome.com/909c5fc6ae.js" crossorigin="anonymous" defer></script>
+    <script>
+        // Scenes play one by one; visitors who turned animations off get a normal scrolling page
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('cine');
+    </script>
 </head>
 <body>
-    <a href="#main" class="skip-link">Skip to content</a>
-    <div class="scroll-progress" aria-hidden="true"></div>
+<a href="#main" class="skip-link">Skip to content</a>
 
-    <!-- Animated Background -->
-    <div class="animated-bg" aria-hidden="true"></div>
-    <canvas id="particles" aria-hidden="true"></canvas>
+<header class="nav" id="nav">
+    <a href="#home" class="nav-name">Yuvasri</a>
+    <div class="nav-side">
+        <a href="Yuvasri.pdf" download>Resume</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu"><span>Menu</span><i aria-hidden="true"></i></button>
+    </div>
+    <nav class="nav-menu" id="navMenu" aria-label="Main">
+        <a href="#about" style="--m:0">About</a>
+        <a href="#expertise" style="--m:1">Skills</a>
+        <a href="#experience" style="--m:2">Experience</a>
+        <a href="#portfolio" style="--m:3">Projects</a>
+        <a href="#achievements" style="--m:4">Achievements</a>
+        <a href="#contact" style="--m:5">Contact</a>
+    </nav>
+</header>
 
-    <!-- Custom Cursor -->
-    <div class="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-outline" aria-hidden="true"></div>
 
-    <!-- Navigation -->
-    <header class="navbar">
-        <a href="#home" class="logo-container" aria-label="Yuvasri, back to top">
-            <img src="log2%20.jpeg" alt="" class="logo" width="44" height="44">
-            <span class="logo-text">Yuvasri</span>
-        </a>
+<main id="main">
 
-        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <nav class="nav-menu" id="navMenu" aria-label="Main">
-            <a href="#about" class="nav-link">About</a>
-            <a href="#expertise" class="nav-link">Expertise</a>
-            <a href="#experience" class="nav-link">Experience</a>
-            <a href="#portfolio" class="nav-link">Projects</a>
-            <a href="#achievements" class="nav-link">Achievements</a>
-            <a href="#skill" class="nav-link">Skills</a>
-            <a href="#contact" class="nav-link">Contact</a>
-            <a href="Yuvasri.pdf" download class="nav-resume">Resume</a>
-        </nav>
-    </header>
-
-    <main id="main">
-
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1 class="hero-title">
-                    <span class="line"><span>Hello, I'm</span></span>
-                    <span class="line"><span class="gradient-text">Yuvasri.</span></span>
-                </h1>
-                <p class="hero-subtitle">Technology <i>|</i> Business Analysis <i>|</i> Product &amp; Project Operations</p>
-                <p class="hero-description">Computer Science Engineering graduate with a strong technical foundation and an interest in business analysis, product operations and technology-driven problem solving. I enjoy understanding how systems work, identifying business needs and connecting people, processes and technology to create practical solutions.</p>
-                <div class="hero-buttons">
-                    <a href="#portfolio" class="btn-primary">Explore My Work</a>
-                    <a href="Yuvasri.pdf" download class="btn-secondary"><i class="fas fa-download" aria-hidden="true"></i> Download Resume</a>
+<section class="panel hero" id="home" aria-label="Introduction" tabindex="-1">
+            <div class="cosmos" aria-hidden="true"></div>
+            <div class="hero-copy">
+                <h1><span class="hello" data-rise>Hi, I am</span> <span class="face"><img src="yuvasri.webp" alt="Portrait of Yuvasri" width="864" height="792" fetchpriority="high"></span><span class="break"></span> <span class="name">Yuvasri</span></h1>
+                <div class="billing rise">
+                    <div><p class="position">Bridging Technical Knowledge with Business Perspectives</p><p class="open-to">Open to roles as Business Analyst, Product Operations Associate and IT Implementation Associate</p></div>
+                    <p class="intro">Computer Science Engineering graduate with a strong technical foundation, an interest in business analysis and product operations, and experience leading technical teams and events.</p>
+                    <p class="hero-links"><a href="#portfolio" class="btn btn-solid">Explore My Work</a> <a href="Yuvasri.pdf" download class="btn">Download Resume</a></p>
                 </div>
             </div>
-            <div class="hero-image">
-                <img src="Untitled%20design%20(1).jpg" alt="Portrait of Yuvasri" width="1200" height="1200" fetchpriority="high">
+        </section>
+
+<section class="panel about" id="about" aria-label="About" tabindex="-1">
+            <div class="cosmos" aria-hidden="true"></div>
+            <div class="about-copy">
+                <div class="portrait"><img src="yuvasri.webp" alt="Portrait of Yuvasri in a navy blazer" width="864" height="792"></div>
+                <div class="about-words">
+                    <h2 data-rise>About me</h2>
+                    <p class="lead" data-rise>I work where technology, business and people meet.</p>
+                    <p data-rise><b>Technology.</b> I hold a B.E. in Computer Science Engineering and work as a UI Development Trainee at Team Tweaks. I build responsive interfaces with React, JavaScript, HTML, CSS and Bootstrap.</p>
+                    <p data-rise><b>Business.</b> I like to know which problem is being solved and how the work moves from one step to the next. That is why business analysis, product operations and IT implementation interest me.</p>
+                    <p data-rise><b>Leadership.</b> I led the technical team of my campus Google Developer Group in 2025, coordinated paper presentations at GRT TEXPO 2024 and presented an IEEE research paper.</p>
+                </div>
+            </div>
+</section>
+
+<!-- Core competencies -->
+
+<section class="panel film skillset" id="expertise" aria-label="Core competencies: Technology" tabindex="-1">
+    <div class="backdrop glow"></div>
+    <div class="veil"></div>
+    <div class="inner">
+        <svg class="paints" aria-hidden="true"><defs><linearGradient id="p-violet" gradientUnits="userSpaceOnUse" x1="3" y1="2" x2="21" y2="22"><stop stop-color="#b9a2ff"/><stop offset="1" stop-color="#5ad1ff"/></linearGradient><linearGradient id="p-warm" gradientUnits="userSpaceOnUse" x1="3" y1="2" x2="21" y2="22"><stop stop-color="#ffc46b"/><stop offset="1" stop-color="#ff5f9e"/></linearGradient><linearGradient id="p-green" gradientUnits="userSpaceOnUse" x1="3" y1="2" x2="21" y2="22"><stop stop-color="#7df0b2"/><stop offset="1" stop-color="#39b6ff"/></linearGradient></defs></svg><div class="torches">
+            <div class="torch sub"><div class="name-of"><p class="kind" aria-hidden="true">Technology</p><h3>Technical</h3></div>
+                <ul><li><span class="icon" style="--glow:#ff6a3d" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#ff6a3d"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg></span>HTML</li><li><span class="icon" style="--glow:#4aa3ff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#4aa3ff"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg></span>CSS</li><li><span class="icon" style="--glow:#f7df1e" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#f7df1e"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg></span>JavaScript</li><li><span class="icon" style="--glow:#61dafb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#61dafb"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></svg></span>React.js</li><li><span class="icon" style="--glow:#a07bff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#a07bff"><path d="M11.77 11.24H9.956V8.202h2.152c1.17 0 1.834.522 1.834 1.466 0 1.008-.773 1.572-2.174 1.572zm.324 1.206H9.957v3.348h2.231c1.459 0 2.232-.585 2.232-1.685s-.795-1.663-2.326-1.663zM24 11.39v1.218c-1.128.108-1.817.944-2.226 2.268-.407 1.319-.463 2.937-.42 4.186.045 1.3-.968 2.5-2.337 2.5H4.985c-1.37 0-2.383-1.2-2.337-2.5.043-1.249-.013-2.867-.42-4.186-.41-1.324-1.1-2.16-2.228-2.268V11.39c1.128-.108 1.819-.944 2.227-2.268.408-1.319.464-2.937.42-4.186-.045-1.3.968-2.5 2.338-2.5h14.032c1.37 0 2.382 1.2 2.337 2.5-.043 1.249.013 2.867.42 4.186.409 1.324 1.098 2.16 2.226 2.268zm-7.927 2.817c0-1.354-.953-2.333-2.368-2.488v-.057c1.04-.169 1.856-1.135 1.856-2.213 0-1.537-1.213-2.538-3.062-2.538h-4.16v10.172h4.181c2.218 0 3.553-1.086 3.553-2.876z"/></svg></span>Bootstrap</li><li><span class="icon" style="--glow:#5cd8d0" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-green)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></svg></span>REST APIs</li></ul>
+            </div>
+            <div class="torch sub"><div class="name-of"><p class="kind" aria-hidden="true">Technology</p><h3>Tools</h3></div>
+                <ul><li><span class="icon" style="--glow:#ff8f78" aria-hidden="true"><svg viewBox="0 0 24 24" fill="url(#p-warm)"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/></svg></span>Figma</li><li><span class="icon" style="--glow:#f8643f" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#f8643f"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg></span>Git</li><li><span class="icon" style="--glow:#ffffff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>GitHub</li><li><span class="icon" style="--glow:#3ea8f7" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#3ea8f7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>VS Code</li><li><span class="icon" style="--glow:#ff7a45" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#ff7a45"><path d="M13.527.099C6.955-.744.942 3.9.099 10.473c-.843 6.572 3.8 12.584 10.373 13.428 6.573.843 12.587-3.801 13.428-10.374C24.744 6.955 20.101.943 13.527.099zm2.471 7.485a.855.855 0 0 0-.593.25l-4.453 4.453-.307-.307-.643-.643c4.389-4.376 5.18-4.418 5.996-3.753zm-4.863 4.861l4.44-4.44a.62.62 0 1 1 .847.903l-4.699 4.125-.588-.588zm.33.694l-1.1.238a.06.06 0 0 1-.067-.032.06.06 0 0 1 .01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074 0 0 1-.085-.039.072.072 0 0 1 .013-.093zm-3.646 6.058a.076.076 0 0 1-.069-.083.077.077 0 0 1 .022-.046h.002l.946-.946 1.222 1.222-2.123-.147zm2.425-1.256a.228.228 0 0 0-.117.256l.203.865a.125.125 0 0 1-.211.117h-.003l-.934-.934-.294-.295 3.762-3.758 1.82-.393.874.874c-1.255 1.102-2.971 2.201-5.1 3.268zm5.279-3.428h-.002l-.839-.839 4.699-4.125a.952.952 0 0 0 .119-.127c-.148 1.345-2.029 3.245-3.977 5.091zm3.657-6.46l-.003-.002a1.822 1.822 0 0 1 2.459-2.684l-1.61 1.613a.119.119 0 0 0 0 .169l1.247 1.247a1.817 1.817 0 0 1-2.093-.343zm2.578 0a1.714 1.714 0 0 1-.271.218h-.001l-1.207-1.207 1.533-1.533c.661.72.637 1.832-.054 2.522zM18.855 6.05a.143.143 0 0 0-.053.157.416.416 0 0 1-.053.45.14.14 0 0 0 .023.197.141.141 0 0 0 .084.03.14.14 0 0 0 .106-.05.691.691 0 0 0 .087-.751.138.138 0 0 0-.194-.033z"/></svg></span>Postman</li><li><span class="icon" style="--glow:#ff7f5c" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ff7f5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg></span>MS PowerPoint</li></ul>
             </div>
         </div>
-        <ul class="hero-highlights">
-            <li><i class="fas fa-graduation-cap" aria-hidden="true"></i> Computer Science Engineering Graduate</li>
-            <li><i class="fas fa-laptop-code" aria-hidden="true"></i> Technical Project Experience</li>
-            <li><i class="fas fa-people-group" aria-hidden="true"></i> Leadership &amp; Team Collaboration</li>
+        <p class="label" data-rise>Core competencies</p>
+        <h2 data-rise>Technology</h2>
+    </div>
+</section>
+
+<section class="panel film skillset" id="expertise-business" aria-label="Core competencies: Business and Operations" data-nav="expertise" tabindex="-1">
+    <div class="backdrop glow"></div>
+    <div class="veil"></div>
+    <div class="inner">
+        <div class="torches">
+            <div class="torch sub"><div class="name-of"><p class="kind" aria-hidden="true">Business &amp; Operations</p><h3>Business Analysis</h3></div>
+                <ul><li><span class="icon" style="--glow:#ff8f78" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-warm)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></span>Requirement Gathering</li><li><span class="icon" style="--glow:#8f8bff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-violet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>BRD</li><li><span class="icon" style="--glow:#5cd8d0" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-green)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8a1 1 0 0 1-1-1V2a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8z"/><path d="M20 8v12a2 2 0 0 1-2 2h-4.182"/><path d="m3.305 19.53.923-.382"/><path d="M4 10.592V4a2 2 0 0 1 2-2h8"/><path d="m4.228 16.852-.924-.383"/><path d="m5.852 15.228-.383-.923"/><path d="m5.852 20.772-.383.924"/><path d="m8.148 15.228.383-.923"/><path d="m8.53 21.696-.382-.924"/><path d="m9.773 16.852.922-.383"/><path d="m9.773 19.148.922.383"/><circle cx="7" cy="18" r="3"/></svg></span>FRD</li><li><span class="icon" style="--glow:#ff8f78" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-warm)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 13a3 3 0 1 0-6 0"/><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/><circle cx="12" cy="8" r="2"/></svg></span>User Stories</li><li><span class="icon" style="--glow:#8f8bff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-violet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7 21v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg></span>Use Cases</li><li><span class="icon" style="--glow:#5cd8d0" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-green)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg></span>Process Mapping</li><li><span class="icon" style="--glow:#ff8f78" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-warm)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span>SDLC</li></ul>
+            </div>
+            <div class="torch sub"><div class="name-of"><p class="kind" aria-hidden="true">Business &amp; Operations</p><h3>Data &amp; Reporting</h3></div>
+                <ul><li><span class="icon" style="--glow:#36c987" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#36c987" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><line x1="3" x2="21" y1="9" y2="9"/><line x1="3" x2="21" y1="15" y2="15"/><line x1="9" x2="9" y1="9" y2="21"/><line x1="15" x2="15" y1="9" y2="21"/></svg></span>MS Excel</li><li><span class="icon" style="--glow:#8f8bff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-violet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span>SQL</li><li><span class="icon" style="--glow:#ff8f78" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-warm)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Data Handling</li><li><span class="icon" style="--glow:#5cd8d0" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-green)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></span>Reporting</li><li><span class="icon" style="--glow:#8f8bff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-violet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76"/><path d="m16 9-5.5 5.5L8 12"/></svg></span>Data Validation</li></ul>
+            </div>
+            <div class="torch sub"><div class="name-of"><p class="kind" aria-hidden="true">Business &amp; Operations</p><h3>Project &amp; Implementation</h3></div>
+                <ul><li><span class="icon" style="--glow:#ff8f78" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-warm)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8"/></svg></span>Agile</li><li><span class="icon" style="--glow:#8f8bff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-violet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M8 7v7"/><path d="M12 7v4"/><path d="M16 7v9"/></svg></span>Scrum</li><li><span class="icon" style="--glow:#4c9aff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#4c9aff"><path d="M11.571 11.513H0a5.218 5.218 0 0 0 5.232 5.215h2.13v2.057A5.215 5.215 0 0 0 12.575 24V12.518a1.005 1.005 0 0 0-1.005-1.005zm5.723-5.756H5.736a5.215 5.215 0 0 0 5.215 5.214h2.129v2.058a5.218 5.218 0 0 0 5.215 5.214V6.758a1.001 1.001 0 0 0-1.001-1.001zM23.013 0H11.455a5.215 5.215 0 0 0 5.215 5.215h2.129v2.057A5.215 5.215 0 0 0 24 12.483V1.005A1.001 1.001 0 0 0 23.013 0Z"/></svg></span>Jira</li><li><span class="icon" style="--glow:#5cd8d0" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-green)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></svg></span>UAT Fundamentals</li><li><span class="icon" style="--glow:#8f8bff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-violet)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9"/></svg></span>SaaS</li><li><span class="icon" style="--glow:#ff8f78" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-warm)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></span>CRM</li><li><span class="icon" style="--glow:#5cd8d0" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-green)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></svg></span>ERP</li><li><span class="icon" style="--glow:#ff8f78" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#p-warm)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15"/><circle cx="18" cy="19" r="3"/><circle cx="6" cy="5" r="3"/></svg></span>Implementation Workflows</li></ul>
+            </div>
+        </div>
+        <p class="label" data-rise>Core competencies</p>
+        <h2 data-rise>Business &amp; Operations</h2>
+    </div>
+</section>
+
+<!-- Experience: a flight through the years -->
+<section class="panel film flight" id="experience" aria-label="Experience and education" tabindex="-1">
+    <div class="backdrop glow"></div>
+    <div class="veil"></div>
+    <div class="inner">
+        <canvas class="stars" aria-hidden="true"></canvas>
+        <h2 data-rise>Experience and education</h2>
+        <ol class="reel">
+            <li class="stop sub"><p class="when">Now</p><span class="dot"></span><h3>UI Development Trainee</h3><p class="org">Team Tweaks</p><ul><li>Working on real-time web development projects</li><li>Developing responsive web interfaces</li><li>Handling frontend development and website improvements</li></ul></li>
+            <li class="stop sub"><p class="when">2025–26</p><span class="dot"></span><h3>Web Development Intern</h3><p class="org">Team Tweaks</p><ul><li>Six-month MERN stack internship, December 2025 to May 2026</li><li>Gained practical experience in web development</li><li>Worked on website development and UI implementation</li></ul></li>
+            <li class="stop sub"><p class="when">2025</p><span class="dot"></span><h3>Web Developer Intern</h3><p class="org">Inertz Technologies &amp; Techno Hacks</p><ul><li>Gained hands-on experience in web development</li><li>Improved frontend development and coding skills</li></ul></li>
+            <li class="stop sub"><p class="when">2022–26</p><span class="dot"></span><h3>B.E. Computer Science Engineering</h3><p class="org">GRT Institute of Engineering and Technology</p><p>CGPA: 8.1 / 10</p></li>
+            <li class="stop sub"><p class="when">2022</p><span class="dot"></span><h3>Higher Secondary Education</h3><p class="org">St Mary's Matric Higher Secondary School, Pallipet</p></li>
+        </ol>
+    </div>
+</section>
+
+<!-- Projects: two shots each -->
+
+<section class="panel film project mediflow" id="portfolio" aria-label="Project: MediFlow" tabindex="-1">
+    <div class="backdrop glow"></div>
+    <div class="veil"></div>
+    <div class="inner">
+        <div class="shots" style="--big:4;--bigm:1.75">
+            <div class="stage"><div class="tilt"><div class="screen"><img src="mediflow.png" alt="MediFlow welcome screen with separate administrator, doctor and patient portals"></div></div></div>
+            <div class="title sub"><p class="label">Hospital Management System, MERN Stack</p><h2>MediFlow</h2></div>
+            <div class="story sub">
+                <ul><li style="--k:0">Mapped end-to-end user journeys and role-based access workflows across three distinct stakeholder portals (Admin, Doctor, and Patient).</li><li style="--k:1">Structured appointment scheduling logic, patient record data flows, and operational dashboards to streamline clinic coordination.</li></ul>
+                <p class="links" style="--k:2"><a href="https://github.com/Yuvasri494/mediflow" target="_blank" rel="noopener" class="btn btn-solid">View on GitHub</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="panel film project rural" id="rural" aria-label="Project: Rural Healthcare Assistant" data-nav="portfolio" tabindex="-1">
+    <div class="backdrop glow"></div>
+    <div class="veil"></div>
+    <div class="inner">
+        <div class="shots" style="--big:2;--bigm:1.12">
+            <div class="stage"><div class="tilt"><div class="screen"><img src="rural-ai.png" alt="Rural Healthcare Assistant home screen with symptom, language and emergency options"></div></div></div>
+            <div class="title sub"><p class="label">Python, Flask</p><h2>Rural Healthcare
+Assistant</h2></div>
+            <div class="story sub">
+                <ul><li style="--k:0">Built a multilingual user-onboarding and symptom-triage flow supporting English, Tamil, and Hindi for accessible healthcare guidance.</li><li style="--k:1">Defined severity classification rules and structured decision trees to route users to appropriate care recommendations.</li></ul>
+                <p class="links" style="--k:2"><a href="https://yuvasri494.github.io/rural-healthcare-ai-agent/" target="_blank" rel="noopener" class="btn btn-solid">Live demo</a> <a href="https://github.com/Yuvasri494/rural-healthcare-ai-agent" target="_blank" rel="noopener" class="btn">GitHub</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="panel film project ghostwallet" id="ghostwallet" aria-label="Project: GhostWallet" data-nav="portfolio" tabindex="-1">
+    <div class="backdrop glow"></div>
+    <div class="veil"></div>
+    <div class="inner">
+        <div class="shots" style="--big:2.9;--bigm:1.35">
+            <div class="stage"><div class="tilt"><div class="screen"><img src="ghostwallet.jpg" alt="GhostWallet app screen with typing analysis next to a transaction form"></div></div></div>
+            <div class="title sub"><p class="label">CyborgDB Hackathon</p><h2>GhostWallet</h2></div>
+            <div class="story sub">
+                <ul><li style="--k:0">Designed a real-time digital payment fraud-detection workflow using behavioral biometrics to flag anomalous user activity.</li><li style="--k:1">Achieved Global Top 50 recognition among 1,300+ participants by presenting a working prototype and business security use case.</li></ul>
+                <p class="links" style="--k:2"><a href="https://github.com/Yuvasri494/GhostWallet" target="_blank" rel="noopener" class="btn btn-solid">View on GitHub</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Achievements -->
+<section class="panel film constellation" id="achievements" aria-label="Leadership and achievements" tabindex="-1">
+    <div class="backdrop glow"></div>
+    <div class="veil"></div>
+    <div class="inner">
+        <h2 class="sub">Leadership and
+achievements</h2>
+        <div class="map"><svg class="dust" viewBox="0 0 2000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="1639" cy="86" r="1.2" fill="#dfe3ff" opacity="0.60"/><circle cx="209" cy="483" r="0.9" fill="#dfe3ff" opacity="0.36"/><circle cx="1600" cy="780" r="1.3" fill="#dfe3ff" opacity="0.55"/><circle cx="1259" cy="739" r="1.1" fill="#dfe3ff" opacity="0.58"/><circle cx="1557" cy="535" r="0.6" fill="#dfe3ff" opacity="0.26"/><circle cx="1125" cy="857" r="0.6" fill="#ffe8ce" opacity="0.31"/><circle cx="1964" cy="634" r="1.2" fill="#ffe8ce" opacity="0.28"/><circle cx="1836" cy="732" r="0.8" fill="#dfe3ff" opacity="0.35"/><circle cx="1645" cy="598" r="1.0" fill="#ffe8ce" opacity="0.75"/><circle cx="1898" cy="792" r="1.2" fill="#ffe8ce" opacity="0.45"/><circle cx="1499" cy="80" r="1.0" fill="#dfe3ff" opacity="0.35"/><circle cx="1299" cy="850" r="0.9" fill="#ffe8ce" opacity="0.38"/><circle cx="411" cy="461" r="1.6" fill="#ffe8ce" opacity="0.35"/><circle cx="1872" cy="772" r="1.5" fill="#dfe3ff" opacity="0.54"/><circle cx="241" cy="205" r="0.5" fill="#ffe8ce" opacity="0.58"/><circle cx="1661" cy="9" r="1.1" fill="#ffe8ce" opacity="0.71"/><circle cx="347" cy="622" r="1.3" fill="#ffe8ce" opacity="0.42"/><circle cx="135" cy="53" r="0.6" fill="#ffe8ce" opacity="0.29"/><circle cx="1890" cy="529" r="1.2" fill="#dfe3ff" opacity="0.52"/><circle cx="398" cy="962" r="1.2" fill="#dfe3ff" opacity="0.35"/><circle cx="1456" cy="467" r="1.5" fill="#ffe8ce" opacity="0.31"/><circle cx="214" cy="840" r="1.3" fill="#dfe3ff" opacity="0.48"/><circle cx="787" cy="356" r="1.5" fill="#dfe3ff" opacity="0.33"/><circle cx="1702" cy="696" r="1.4" fill="#dfe3ff" opacity="0.53"/><circle cx="455" cy="423" r="0.9" fill="#dfe3ff" opacity="0.79"/><circle cx="1066" cy="332" r="1.5" fill="#dfe3ff" opacity="0.33"/><circle cx="1167" cy="103" r="1.5" fill="#dfe3ff" opacity="0.44"/><circle cx="980" cy="818" r="1.2" fill="#ffe8ce" opacity="0.54"/><circle cx="108" cy="388" r="0.8" fill="#dfe3ff" opacity="0.67"/><circle cx="114" cy="327" r="0.9" fill="#ffe8ce" opacity="0.52"/><circle cx="582" cy="400" r="1.0" fill="#ffe8ce" opacity="0.51"/><circle cx="1267" cy="929" r="1.5" fill="#dfe3ff" opacity="0.69"/><circle cx="80" cy="554" r="0.9" fill="#ffe8ce" opacity="0.64"/><circle cx="720" cy="594" r="1.4" fill="#ffe8ce" opacity="0.68"/><circle cx="1490" cy="498" r="1.2" fill="#dfe3ff" opacity="0.68"/><circle cx="77" cy="607" r="0.9" fill="#dfe3ff" opacity="0.27"/><circle cx="1977" cy="239" r="0.7" fill="#ffe8ce" opacity="0.42"/><circle cx="103" cy="91" r="0.5" fill="#ffe8ce" opacity="0.46"/><circle cx="613" cy="319" r="1.5" fill="#dfe3ff" opacity="0.33"/><circle cx="1771" cy="508" r="1.1" fill="#ffe8ce" opacity="0.69"/><circle cx="259" cy="353" r="0.9" fill="#dfe3ff" opacity="0.77"/><circle cx="1127" cy="587" r="1.0" fill="#ffe8ce" opacity="0.37"/><circle cx="582" cy="484" r="0.8" fill="#dfe3ff" opacity="0.71"/><circle cx="1110" cy="912" r="0.7" fill="#ffe8ce" opacity="0.68"/><circle cx="948" cy="31" r="1.5" fill="#ffe8ce" opacity="0.71"/><circle cx="1458" cy="980" r="1.2" fill="#ffe8ce" opacity="0.67"/><circle cx="1278" cy="264" r="1.6" fill="#dfe3ff" opacity="0.71"/><circle cx="905" cy="236" r="1.0" fill="#ffe8ce" opacity="0.76"/><circle cx="440" cy="10" r="0.7" fill="#dfe3ff" opacity="0.66"/><circle cx="1204" cy="413" r="0.8" fill="#ffe8ce" opacity="0.78"/><circle cx="116" cy="748" r="1.5" fill="#dfe3ff" opacity="0.72"/><circle cx="929" cy="283" r="1.2" fill="#ffe8ce" opacity="0.49"/><circle cx="35" cy="184" r="1.3" fill="#dfe3ff" opacity="0.75"/><circle cx="639" cy="692" r="1.0" fill="#dfe3ff" opacity="0.40"/><circle cx="1925" cy="982" r="1.1" fill="#dfe3ff" opacity="0.32"/><circle cx="395" cy="12" r="1.0" fill="#dfe3ff" opacity="0.62"/><circle cx="141" cy="643" r="1.3" fill="#ffe8ce" opacity="0.39"/><circle cx="888" cy="812" r="1.5" fill="#dfe3ff" opacity="0.75"/><circle cx="853" cy="88" r="1.1" fill="#ffe8ce" opacity="0.42"/><circle cx="1757" cy="288" r="0.5" fill="#ffe8ce" opacity="0.50"/><circle cx="1059" cy="813" r="1.3" fill="#dfe3ff" opacity="0.77"/><circle cx="1443" cy="592" r="1.3" fill="#ffe8ce" opacity="0.68"/><circle cx="319" cy="238" r="1.4" fill="#dfe3ff" opacity="0.73"/><circle cx="1647" cy="564" r="1.4" fill="#ffe8ce" opacity="0.53"/><circle cx="1293" cy="385" r="0.9" fill="#ffe8ce" opacity="0.38"/><circle cx="1405" cy="422" r="1.3" fill="#dfe3ff" opacity="0.46"/><circle cx="1813" cy="30" r="0.7" fill="#dfe3ff" opacity="0.74"/><circle cx="1320" cy="785" r="0.7" fill="#dfe3ff" opacity="0.49"/><circle cx="275" cy="307" r="0.8" fill="#dfe3ff" opacity="0.36"/><circle cx="1034" cy="213" r="0.8" fill="#dfe3ff" opacity="0.74"/><circle cx="1795" cy="139" r="0.6" fill="#dfe3ff" opacity="0.33"/><circle cx="1462" cy="663" r="1.2" fill="#ffe8ce" opacity="0.48"/><circle cx="1785" cy="303" r="0.9" fill="#ffe8ce" opacity="0.39"/><circle cx="30" cy="474" r="1.0" fill="#dfe3ff" opacity="0.62"/><circle cx="284" cy="736" r="0.6" fill="#dfe3ff" opacity="0.72"/><circle cx="1412" cy="75" r="1.3" fill="#ffe8ce" opacity="0.73"/><circle cx="532" cy="79" r="0.8" fill="#ffe8ce" opacity="0.73"/><circle cx="1375" cy="155" r="1.4" fill="#dfe3ff" opacity="0.40"/><circle cx="1811" cy="933" r="1.4" fill="#dfe3ff" opacity="0.46"/><circle cx="1747" cy="273" r="1.5" fill="#ffe8ce" opacity="0.63"/><circle cx="651" cy="905" r="0.6" fill="#dfe3ff" opacity="0.50"/><circle cx="1840" cy="681" r="1.3" fill="#dfe3ff" opacity="0.68"/><circle cx="1785" cy="254" r="0.9" fill="#ffe8ce" opacity="0.61"/><circle cx="1993" cy="309" r="0.9" fill="#ffe8ce" opacity="0.72"/><circle cx="46" cy="126" r="0.9" fill="#ffe8ce" opacity="0.42"/><circle cx="91" cy="292" r="0.7" fill="#ffe8ce" opacity="0.65"/><circle cx="1504" cy="655" r="1.1" fill="#ffe8ce" opacity="0.54"/><circle cx="1877" cy="701" r="0.9" fill="#ffe8ce" opacity="0.35"/><circle cx="1380" cy="979" r="1.2" fill="#ffe8ce" opacity="0.36"/><circle cx="44" cy="382" r="1.1" fill="#dfe3ff" opacity="0.47"/><circle cx="1500" cy="534" r="0.9" fill="#dfe3ff" opacity="0.75"/><circle cx="984" cy="330" r="0.9" fill="#dfe3ff" opacity="0.76"/><circle cx="532" cy="258" r="1.3" fill="#dfe3ff" opacity="0.38"/><circle cx="1502" cy="325" r="1.3" fill="#ffe8ce" opacity="0.34"/><circle cx="1919" cy="121" r="1.4" fill="#dfe3ff" opacity="0.31"/><circle cx="1249" cy="708" r="1.3" fill="#dfe3ff" opacity="0.67"/><circle cx="375" cy="224" r="1.1" fill="#dfe3ff" opacity="0.41"/><circle cx="1638" cy="15" r="1.5" fill="#dfe3ff" opacity="0.38"/><circle cx="1060" cy="425" r="0.9" fill="#dfe3ff" opacity="0.74"/><circle cx="458" cy="269" r="0.7" fill="#dfe3ff" opacity="0.73"/><circle cx="1814" cy="982" r="1.6" fill="#ffe8ce" opacity="0.73"/><circle cx="261" cy="180" r="1.5" fill="#ffe8ce" opacity="0.39"/><circle cx="1483" cy="223" r="0.7" fill="#dfe3ff" opacity="0.46"/><circle cx="176" cy="26" r="1.5" fill="#dfe3ff" opacity="0.34"/><circle cx="1210" cy="990" r="1.2" fill="#ffe8ce" opacity="0.75"/><circle cx="801" cy="681" r="1.2" fill="#ffe8ce" opacity="0.25"/><circle cx="661" cy="759" r="1.4" fill="#ffe8ce" opacity="0.53"/><circle cx="640" cy="416" r="1.2" fill="#ffe8ce" opacity="0.31"/><circle cx="1511" cy="198" r="0.6" fill="#dfe3ff" opacity="0.37"/><circle cx="1108" cy="215" r="1.2" fill="#dfe3ff" opacity="0.34"/><circle cx="583" cy="26" r="0.8" fill="#dfe3ff" opacity="0.72"/><circle cx="168" cy="112" r="0.7" fill="#dfe3ff" opacity="0.26"/><circle cx="212" cy="742" r="1.5" fill="#ffe8ce" opacity="0.54"/><circle cx="1754" cy="658" r="0.8" fill="#dfe3ff" opacity="0.64"/><circle cx="299" cy="519" r="1.2" fill="#dfe3ff" opacity="0.78"/><circle cx="1071" cy="859" r="1.5" fill="#ffe8ce" opacity="0.40"/><circle cx="977" cy="101" r="1.2" fill="#ffe8ce" opacity="0.31"/><circle cx="1056" cy="513" r="1.2" fill="#ffe8ce" opacity="0.45"/><circle cx="538" cy="670" r="1.1" fill="#ffe8ce" opacity="0.72"/><circle cx="762" cy="347" r="0.8" fill="#dfe3ff" opacity="0.61"/><circle cx="1576" cy="643" r="1.0" fill="#dfe3ff" opacity="0.48"/><circle cx="74" cy="736" r="0.8" fill="#dfe3ff" opacity="0.58"/><circle cx="1672" cy="601" r="1.5" fill="#ffe8ce" opacity="0.73"/><circle cx="114" cy="392" r="0.6" fill="#dfe3ff" opacity="0.41"/><circle cx="746" cy="164" r="1.2" fill="#ffe8ce" opacity="0.27"/><circle cx="768" cy="33" r="1.3" fill="#dfe3ff" opacity="0.70"/><circle cx="752" cy="896" r="1.3" fill="#ffe8ce" opacity="0.48"/><circle cx="1724" cy="695" r="0.9" fill="#dfe3ff" opacity="0.31"/><circle cx="1641" cy="413" r="0.9" fill="#dfe3ff" opacity="0.27"/><circle cx="931" cy="923" r="1.2" fill="#ffe8ce" opacity="0.78"/><circle cx="1640" cy="11" r="0.6" fill="#dfe3ff" opacity="0.58"/><circle cx="1975" cy="997" r="0.8" fill="#ffe8ce" opacity="0.73"/><circle cx="934" cy="151" r="0.6" fill="#ffe8ce" opacity="0.59"/><circle cx="337" cy="973" r="1.5" fill="#dfe3ff" opacity="0.77"/><circle cx="1610" cy="977" r="1.3" fill="#ffe8ce" opacity="0.47"/><circle cx="1819" cy="76" r="0.6" fill="#dfe3ff" opacity="0.77"/><circle cx="614" cy="381" r="0.7" fill="#ffe8ce" opacity="0.73"/><circle cx="562" cy="874" r="0.9" fill="#ffe8ce" opacity="0.56"/><circle cx="417" cy="751" r="1.4" fill="#ffe8ce" opacity="0.61"/><circle cx="26" cy="825" r="1.0" fill="#ffe8ce" opacity="0.72"/><circle cx="1103" cy="232" r="0.6" fill="#ffe8ce" opacity="0.56"/><circle cx="1567" cy="531" r="1.1" fill="#dfe3ff" opacity="0.59"/><circle cx="657" cy="433" r="1.5" fill="#dfe3ff" opacity="0.80"/><circle cx="1059" cy="488" r="1.3" fill="#dfe3ff" opacity="0.66"/><circle cx="250" cy="942" r="0.7" fill="#dfe3ff" opacity="0.64"/><circle cx="1771" cy="210" r="0.6" fill="#dfe3ff" opacity="0.75"/><circle cx="27" cy="692" r="0.6" fill="#ffe8ce" opacity="0.62"/><circle cx="1091" cy="244" r="1.1" fill="#dfe3ff" opacity="0.56"/><circle cx="951" cy="82" r="1.1" fill="#dfe3ff" opacity="0.66"/><circle cx="609" cy="770" r="1.5" fill="#ffe8ce" opacity="0.60"/><circle cx="710" cy="847" r="0.6" fill="#dfe3ff" opacity="0.36"/><circle cx="684" cy="526" r="1.3" fill="#dfe3ff" opacity="0.69"/><circle cx="724" cy="6" r="0.9" fill="#dfe3ff" opacity="0.28"/><circle cx="85" cy="89" r="1.3" fill="#dfe3ff" opacity="0.67"/><circle cx="1349" cy="81" r="1.6" fill="#ffe8ce" opacity="0.79"/><circle cx="561" cy="805" r="1.3" fill="#ffe8ce" opacity="0.77"/><circle cx="638" cy="521" r="1.5" fill="#ffe8ce" opacity="0.59"/><circle cx="1428" cy="879" r="1.0" fill="#dfe3ff" opacity="0.80"/><circle cx="843" cy="933" r="0.5" fill="#ffe8ce" opacity="0.54"/><circle cx="21" cy="334" r="1.5" fill="#ffe8ce" opacity="0.26"/><circle cx="196" cy="508" r="1.0" fill="#dfe3ff" opacity="0.47"/><circle cx="1453" cy="335" r="1.4" fill="#dfe3ff" opacity="0.67"/><circle cx="471" cy="123" r="1.4" fill="#ffe8ce" opacity="0.54"/><circle cx="1264" cy="356" r="1.1" fill="#dfe3ff" opacity="0.78"/><circle cx="787" cy="695" r="1.1" fill="#dfe3ff" opacity="0.26"/><circle cx="237" cy="720" r="1.2" fill="#ffe8ce" opacity="0.49"/><circle cx="249" cy="908" r="0.6" fill="#ffe8ce" opacity="0.54"/><circle cx="205" cy="652" r="0.8" fill="#dfe3ff" opacity="0.26"/><circle cx="1468" cy="212" r="1.1" fill="#dfe3ff" opacity="0.61"/><circle cx="747" cy="507" r="1.5" fill="#ffe8ce" opacity="0.70"/></svg><svg class="thread thread-wide" viewBox="0 0 200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M6 94 Q29.5 71 53 84"/><path d="M53 84 Q80 71 107 96"/><path d="M107 96 Q122.5 73 138 86"/><path d="M138 86 Q154 64 170 77"/></svg><svg class="thread thread-small" viewBox="0 0 100 200" preserveAspectRatio="none" aria-hidden="true"><path d="M6 20 Q-1 39 8 58"/><path d="M8 58 Q-1 84 6 110"/><path d="M6 110 Q-1 127.5 9 145"/><path d="M9 145 Q-1 160 6 175"/></svg>
+        <ul class="awards sub">
+            <li style="--x:6;--y:94;--px:6;--py:20;--k:0;--j:0"><i class="star" aria-hidden="true"></i><p class="mark">Team Lead</p><div><h3>GDGoC Technical Team Lead, 2025</h3><p>Led the technical team of Google Developer Groups on Campus.</p></div><p class="shows">Technical leadership and responsibility for a team</p></li>
+            <li style="--x:53;--y:84;--px:8;--py:58;--k:1;--j:1"><i class="star" aria-hidden="true"></i><p class="mark">Coordinator</p><div><h3>GRT TEXPO 2024</h3><p>Coordinated the paper presentation event.</p></div><p class="shows">Event coordination and communication</p></li>
         </ul>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about-section">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">About me</h2>
-            <p class="about-statement" data-words>I build the interface, and I ask what the business needs it to do. The most useful technology starts with understanding the people and the process behind it.</p>
-            <div class="about-content">
-                <div class="about-image" data-aos="wipe">
-                    <img src="IMG-20250310-WA0026.jpg" alt="Yuvasri standing in front of a colourful city mural" loading="lazy" width="1200" height="1600">
-                </div>
-                <div class="about-text">
-                    <div data-aos="fade-up">
-                        <h3>Technical background</h3>
-                        <p>I hold a B.E. in Computer Science Engineering and work as a UI Developer. I have built web applications with React, JavaScript, HTML and CSS, connected them to REST APIs, and designed the databases behind them.</p>
-                    </div>
-                    <div data-aos="fade-up">
-                        <h3>Business perspective</h3>
-                        <p>Building a hospital management system taught me that the hard part is often the workflow: who does what, in which order, and what happens when two people want the same slot. That is what draws me to business analysis, product workflows and technology implementation, and I am building my knowledge of them now.</p>
-                    </div>
-                    <div data-aos="fade-up">
-                        <h3>Working with people</h3>
-                        <p>I led the technical team of my campus Google Developer Group, coordinated paper presentations at GRT TEXPO 2024 and presented an IEEE research paper. Each one meant explaining technical ideas to people with different backgrounds.</p>
-                    </div>
-                </div>
-            </div>
+        <ul class="awards sub">
+            <li style="--x:107;--y:96;--px:6;--py:110;--k:2;--j:0"><i class="star" aria-hidden="true"></i><p class="mark">IEEE</p><div><h3>Published research, Document 11507731</h3><p>Co-authored and presented a paper on detecting forged documents with machine learning. <a href="https://ieeexplore.ieee.org/document/11507731" target="_blank" rel="noopener">Read it on IEEE Xplore</a></p></div><p class="shows">Research, teamwork and clear presentation</p></li>
+            <li style="--x:138;--y:86;--px:9;--py:145;--k:3;--j:1"><i class="star" aria-hidden="true"></i><p class="mark">Top 50</p><div><h3>GhostWallet, CyborgDB Hackathon 2025</h3><p>Ranked in the global Top 50 as an individual participant.</p></div><p class="shows">Independent technical problem solving</p></li>
+            <li style="--x:170;--y:77;--px:6;--py:175;--k:4;--j:2"><i class="star" aria-hidden="true"></i><p class="mark">2nd Prize</p><div><h3>National Cybersecurity Hackathon</h3><p>Won second prize at GRT TEXPO’25.</p></div><p class="shows">Problem solving to a deadline</p></li>
+        </ul>
         </div>
-    </section>
+        <p class="also">I have also taken part in other technical events and team activities.</p>
+    </div>
+</section>
 
-    <!-- Core Competencies -->
-    <section id="expertise" class="expertise-section">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Core competencies</h2>
-            <p class="section-intro" data-aos="fade-up">Three strengths that work together, each marked by how well I know it today.</p>
-            <div class="pillars">
-                <article class="pillar">
-                    <i class="fas fa-code pillar-icon" aria-hidden="true"></i>
-                    <h3>Technical Foundation</h3>
-                    <p>I understand how software is built because I build it.</p>
-                    <h4 class="level level-hands">Hands-on experience</h4>
-                    <ul>
-                        <li>Web application development</li>
-                        <li>React.js and JavaScript</li>
-                        <li>HTML, CSS and Bootstrap</li>
-                        <li>REST APIs and MongoDB</li>
-                        <li>Figma and UI understanding</li>
-                    </ul>
-                    <h4 class="level level-working">Working knowledge</h4>
-                    <ul>
-                        <li>Computer science fundamentals</li>
-                        <li>SQL</li>
-                        <li>Software development lifecycle</li>
-                    </ul>
-                </article>
-                <article class="pillar">
-                    <i class="fas fa-diagram-project pillar-icon" aria-hidden="true"></i>
-                    <h3>Business Analysis &amp; Product Understanding</h3>
-                    <p>I am learning to turn a business need into a clear requirement.</p>
-                    <h4 class="level level-working">Working knowledge</h4>
-                    <ul>
-                        <li>Product workflow understanding</li>
-                        <li>SDLC</li>
-                    </ul>
-                    <h4 class="level level-learning">Currently learning</h4>
-                    <ul>
-                        <li>Business analysis fundamentals</li>
-                        <li>Requirement gathering</li>
-                        <li>BRD, FRD and functional requirements</li>
-                        <li>User stories and use cases</li>
-                        <li>Process mapping</li>
-                        <li>ERP and CRM fundamentals</li>
-                    </ul>
-                </article>
-                <article class="pillar">
-                    <i class="fas fa-users pillar-icon" aria-hidden="true"></i>
-                    <h3>Leadership &amp; Collaboration</h3>
-                    <p>I have led a technical team and coordinated events with real deadlines.</p>
-                    <h4 class="level level-hands">Hands-on experience</h4>
-                    <ul>
-                        <li>Technical leadership</li>
-                        <li>Team coordination</li>
-                        <li>Team collaboration</li>
-                        <li>Event management</li>
-                        <li>Problem solving</li>
-                        <li>Communication and presentation</li>
-                    </ul>
-                    <h4 class="level level-working">Working knowledge</h4>
-                    <ul>
-                        <li>Project coordination</li>
-                    </ul>
-                </article>
-            </div>
+<!-- Contact -->
+<section class="panel film " id="contact" aria-label="Contact" tabindex="-1">
+    <div class="backdrop glow"></div>
+    <div class="veil"></div>
+    <div class="inner">
+        <i class="edge" aria-hidden="true"></i>
+        <div class="closing">
+            <h2 data-rise>Let's talk</h2>
+            <p class="overview" data-rise>I am looking for a role where technology, business and teamwork meet.</p>
+            <p class="mail" data-rise><a href="mailto:yuvas5466@gmail.com">yuvas5466@gmail.com</a></p>
+            <p class="links" data-rise><a href="Yuvasri.pdf" download class="btn btn-solid">Download Resume</a> <a href="https://www.linkedin.com/in/yuvasri-govindarajan-530a65294" target="_blank" rel="noopener" class="btn">LinkedIn</a> <a href="https://github.com/Yuvasri494" target="_blank" rel="noopener" class="btn">GitHub</a></p>
+            <p class="small" data-rise>&copy; 2026 Yuvasri G</p>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience-section">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Experience and education</h2>
-            <ol class="timeline">
-                <li class="timeline-item current" data-aos="fade-up">
-                    <p class="timeline-date">Current role</p>
-                    <div>
-                        <h3>UI Developer</h3>
-                        <p class="timeline-org">Team Tweaks</p>
-                        <ul>
-                            <li>Develop responsive websites with HTML, CSS and Bootstrap</li>
-                            <li>Implement user interfaces in React</li>
-                            <li>Convert Figma designs into working web pages</li>
-                            <li>Contribute UI improvements and ongoing project development</li>
-                        </ul>
-                    </div>
-                </li>
-                <li class="timeline-item" data-aos="fade-up">
-                    <p class="timeline-date">2025</p>
-                    <div>
-                        <h3>Web Developer Intern</h3>
-                        <p class="timeline-org">Inertz Technologies &amp; Techno Hacks</p>
-                        <p>Built responsive UI components from design requirements using HTML, CSS and JavaScript.</p>
-                    </div>
-                </li>
-                <li class="timeline-item" data-aos="fade-up">
-                    <p class="timeline-date">2022 – 2026</p>
-                    <div>
-                        <h3>B.E. Computer Science Engineering</h3>
-                        <p class="timeline-org">GRT Institute of Engineering and Technology</p>
-                        <p>CGPA: 8.1 / 10</p>
-                    </div>
-                </li>
-                <li class="timeline-item" data-aos="fade-up">
-                    <p class="timeline-date">2022</p>
-                    <div>
-                        <h3>Higher Secondary Education</h3>
-                        <p class="timeline-org">St Mary's Matric Higher Secondary School, Pallipet</p>
-                    </div>
-                </li>
-            </ol>
-        </div>
-    </section>
+<div class="flyer" aria-hidden="true"><img src="yuvasri.webp" alt="" width="864" height="792"></div>
+</main>
+<p class="sr-only" id="say" role="status"></p>
 
-    <!-- Projects Section -->
-    <section id="portfolio" class="portfolio-section">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Projects</h2>
-            <p class="section-intro" data-aos="fade-up">What each one solves, who it is for, and how I built it.</p>
-
-            <!-- Featured: MediFlow -->
-            <article class="feature">
-                <div class="feature-shot">
-                    <img src="mediflow.png" alt="MediFlow welcome screen with separate administrator, doctor and patient portals" loading="lazy" width="1915" height="848">
-                </div>
-                <div class="feature-head" data-aos="fade-up">
-                    <div>
-                        <h3>MediFlow</h3>
-                        <p class="project-type">Hospital Management System</p>
-                    </div>
-                    <a href="https://github.com/Yuvasri494/mediflow" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> View on GitHub</a>
-                </div>
-                <p class="feature-overview" data-aos="fade-up">A full-stack platform that brings patients, doctors and administrators into one system for appointments, live queues, prescriptions and department management.</p>
-                <dl class="facts">
-                    <div data-aos="fade-up"><dt>Business problem</dt><dd>When booking, queues and records are handled separately, slots can clash and patients cannot tell how long they will wait.</dd></div>
-                    <div data-aos="fade-up"><dt>Target users</dt><dd>Patients, doctors and hospital administrators, each with their own portal and permissions.</dd></div>
-                    <div data-aos="fade-up"><dt>Key features</dt><dd>Appointment booking with double-booking prevention, live queue position, digital prescriptions and an admin dashboard.</dd></div>
-                    <div data-aos="fade-up"><dt>Technical implementation</dt><dd>React, Node.js, Express and MongoDB, with JWT login, role-based access control and Socket.IO for real-time updates.</dd></div>
-                    <div data-aos="fade-up"><dt>My contribution</dt><dd>Built the system: secured APIs, doctor and patient modules, the booking flow, the real-time queue and the role-based dashboards.</dd></div>
-                    <div data-aos="fade-up"><dt>What it demonstrates</dt><dd>Turning a multi-role operational process into clear rules, permissions and working software.</dd></div>
-                </dl>
-
-                <div class="flow-block">
-                    <h4 data-aos="fade-up">How one hospital visit moves through MediFlow</h4>
-                    <div class="flow" id="flow">
-                        <svg class="flow-lines" aria-hidden="true"></svg>
-                        <div class="flow-lanes" aria-hidden="true"><span>Patient</span><span>System</span><span>Doctor</span><span>Admin</span></div>
-                        <ol class="flow-steps">
-                            <li data-lane="4"><b>Admin</b>Sets up departments and doctors</li>
-                            <li data-lane="1"><b>Patient</b>Chooses a department, doctor, date and slot</li>
-                            <li data-lane="2"><b>System</b>Checks the slot to prevent a double booking</li>
-                            <li data-lane="1"><b>Patient</b>Follows their queue position live</li>
-                            <li data-lane="3"><b>Doctor</b>Reviews history and starts the consultation</li>
-                            <li data-lane="3"><b>Doctor</b>Issues a digital prescription</li>
-                            <li data-lane="2"><b>System</b>Notifies the patient of the update</li>
-                            <li data-lane="1"><b>Patient</b>Downloads the prescription as a PDF</li>
-                            <li data-lane="4"><b>Admin</b>Oversees all appointments from the dashboard</li>
-                        </ol>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Other projects -->
-            <div class="project-stack">
-                <article class="project-card">
-                    <div class="project-media"><img src="rural-ai.png" alt="Rural Healthcare AI Assistant home screen with symptom, language and emergency options" loading="lazy" class="fit"></div>
-                    <div class="project-body">
-                        <h3>Rural Healthcare AI Assistant</h3>
-                        <p class="project-overview">A health guidance assistant in English, Hindi and Tamil, built at an IBM hackathon.</p>
-                        <dl>
-                            <div><dt>Business problem</dt><dd>Basic health guidance is hard to reach where internet access is limited and English is not the first language.</dd></div>
-                            <div><dt>Target users</dt><dd>Rural communities, and clinics or kiosks that serve them.</dd></div>
-                            <div><dt>Key features</dt><dd>Symptom lookup, language switching and an emergency option.</dd></div>
-                            <div><dt>Technical implementation</dt><dd>Python and Flask, with fuzzy matching over a CSV knowledge base.</dd></div>
-                            <div><dt>My contribution</dt><dd>Designed the symptom and severity knowledge base and built the assistant.</dd></div>
-                            <div><dt>What it demonstrates</dt><dd>Designing around real user constraints: language, access and safety.</dd></div>
-                        </dl>
-                        <div class="project-links">
-                            <a href="https://yuvasri494.github.io/rural-healthcare-ai-agent/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a>
-                            <a href="https://github.com/Yuvasri494/rural-healthcare-ai-agent" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-media"><img src="travel.jpg" alt="Illustrated globe with landmarks and aircraft, the BonTrip project artwork" loading="lazy"></div>
-                    <div class="project-body">
-                        <h3>BonTrip</h3>
-                        <p class="project-overview">A responsive travel website that takes visitors from browsing destinations to requesting a trip.</p>
-                        <dl>
-                            <div><dt>Business problem</dt><dd>A travel agency needs visitors to find a destination and start a booking without leaving the page.</dd></div>
-                            <div><dt>Target users</dt><dd>Travellers comparing destinations on a phone or computer.</dd></div>
-                            <div><dt>Key features</dt><dd>Destination gallery, trip-booking window and contact form.</dd></div>
-                            <div><dt>Technical implementation</dt><dd>HTML5, CSS3 and vanilla JavaScript with client-side form handling.</dd></div>
-                            <div><dt>My contribution</dt><dd>Converted the full design into a responsive site and built the booking interaction.</dd></div>
-                            <div><dt>What it demonstrates</dt><dd>Mapping a customer journey into a simple interface.</dd></div>
-                        </dl>
-                        <div class="project-links">
-                            <a href="https://yuvasri494.github.io/travel-Bontrips/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a>
-                            <a href="https://github.com/Yuvasri494/travel-Bontrips" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-media"><img src="jewel.jpg" alt="Jewellery Boutique home page showing a gold necklace collection" loading="lazy" class="focus-right"></div>
-                    <div class="project-body">
-                        <h3>Jewellery Boutique</h3>
-                        <p class="project-overview">The storefront of an online jewellery shop, from catalogue to cart.</p>
-                        <dl>
-                            <div><dt>Business problem</dt><dd>A boutique needs to present its collection online so shoppers can narrow down what they want.</dd></div>
-                            <div><dt>Target users</dt><dd>Online shoppers looking for jewellery by category.</dd></div>
-                            <div><dt>Key features</dt><dd>Product catalogue, category filters and add-to-cart interface.</dd></div>
-                            <div><dt>Technical implementation</dt><dd>HTML5, CSS3 and JavaScript, frontend only.</dd></div>
-                            <div><dt>My contribution</dt><dd>Developed the responsive storefront with a consistent catalogue and cart design.</dd></div>
-                            <div><dt>What it demonstrates</dt><dd>Understanding how e-commerce screens support a buying decision.</dd></div>
-                        </dl>
-                        <div class="project-links">
-                            <a href="https://yuvasri494.github.io/jewllery/" target="_blank" rel="noopener" class="project-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a>
-                            <a href="https://github.com/Yuvasri494/jewllery" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Achievements Section -->
-    <section id="achievements" class="achievements-section">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Leadership and achievements</h2>
-            <ul class="achievements">
-                <li class="achievement" data-aos="fade-up">
-                    <p class="achievement-mark">Team Lead</p>
-                    <div>
-                        <h3>GDGoC Technical Team Lead, 2025</h3>
-                        <p>Led the technical team of Google Developer Groups on Campus.</p>
-                    </div>
-                    <p class="achievement-shows"><b>Demonstrates</b> Technical leadership and taking responsibility for a team</p>
-                </li>
-                <li class="achievement" data-aos="fade-up">
-                    <p class="achievement-mark">Top 50</p>
-                    <div>
-                        <h3>GhostWallet, CyborgDB Hackathon 2025</h3>
-                        <p>Ranked in the global Top 50 as an individual participant.</p>
-                    </div>
-                    <p class="achievement-shows"><b>Demonstrates</b> Independent technical contribution under time pressure</p>
-                </li>
-                <li class="achievement" data-aos="fade-up">
-                    <p class="achievement-mark">IEEE</p>
-                    <div>
-                        <h3>Published research, Document 11507731</h3>
-                        <p>Co-authored and presented a paper on using machine learning to detect forged documents. <a href="https://ieeexplore.ieee.org/document/11507731" target="_blank" rel="noopener">Read it on IEEE Xplore</a></p>
-                    </div>
-                    <p class="achievement-shows"><b>Demonstrates</b> Structured research, documentation and clear presentation</p>
-                </li>
-                <li class="achievement" data-aos="fade-up">
-                    <p class="achievement-mark">2nd Prize</p>
-                    <div>
-                        <h3>Xploreathon 2025</h3>
-                        <p>Won second prize in the hackathon.</p>
-                    </div>
-                    <p class="achievement-shows"><b>Demonstrates</b> Problem solving and delivering a solution to a deadline</p>
-                </li>
-                <li class="achievement" data-aos="fade-up">
-                    <p class="achievement-mark">Coordinator</p>
-                    <div>
-                        <h3>GRT TEXPO 2024</h3>
-                        <p>Coordinated the paper presentation event.</p>
-                    </div>
-                    <p class="achievement-shows"><b>Demonstrates</b> Event management, coordination and communication</p>
-                </li>
-            </ul>
-            <p class="achievements-note" data-aos="fade-up">I have also taken part in other technical team activities and events, which built my teamwork and confidence in front of a group.</p>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skill" class="skills-section">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Skills</h2>
-            <div class="skill-filter" role="group" aria-label="Highlight skills by level" data-aos="fade-up">
-                <button type="button" class="active" data-filter="all" aria-pressed="true">All skills</button>
-                <button type="button" class="level level-hands" data-filter="hands" aria-pressed="false">Hands-on</button>
-                <button type="button" class="level level-working" data-filter="working" aria-pressed="false">Working knowledge</button>
-                <button type="button" class="level level-learning" data-filter="learning" aria-pressed="false">Learning</button>
-            </div>
-            <div class="skills-container">
-                <div class="skill-row" data-aos="fade-up">
-                    <h3>Technical</h3>
-                    <ul class="skill-tags">
-                        <li class="skill-tag" data-level="hands">React.js</li>
-                        <li class="skill-tag" data-level="hands">JavaScript</li>
-                        <li class="skill-tag" data-level="hands">HTML</li>
-                        <li class="skill-tag" data-level="hands">CSS</li>
-                        <li class="skill-tag" data-level="hands">Bootstrap</li>
-                        <li class="skill-tag" data-level="hands">REST APIs</li>
-                        <li class="skill-tag" data-level="hands">MongoDB</li>
-                    </ul>
-                </div>
-                <div class="skill-row" data-aos="fade-up">
-                    <h3>Business &amp; Analysis</h3>
-                    <ul class="skill-tags">
-                        <li class="skill-tag" data-level="working">SDLC</li>
-                        <li class="skill-tag" data-level="learning">Business Analysis Fundamentals</li>
-                        <li class="skill-tag" data-level="learning">Requirement Gathering</li>
-                        <li class="skill-tag" data-level="learning">BRD</li>
-                        <li class="skill-tag" data-level="learning">FRD</li>
-                        <li class="skill-tag" data-level="learning">User Stories</li>
-                        <li class="skill-tag" data-level="learning">Use Cases</li>
-                        <li class="skill-tag" data-level="learning">ERP and CRM Fundamentals</li>
-                    </ul>
-                </div>
-                <div class="skill-row" data-aos="fade-up">
-                    <h3>Data &amp; Reporting</h3>
-                    <ul class="skill-tags">
-                        <li class="skill-tag" data-level="working">MS Excel</li>
-                        <li class="skill-tag" data-level="working">SQL</li>
-                        <li class="skill-tag" data-level="working">Data Handling</li>
-                        <li class="skill-tag" data-level="working">Reporting</li>
-                        <li class="skill-tag" data-level="working">Data Validation</li>
-                    </ul>
-                </div>
-                <div class="skill-row" data-aos="fade-up">
-                    <h3>Tools</h3>
-                    <ul class="skill-tags">
-                        <li class="skill-tag" data-level="hands">GitHub</li>
-                        <li class="skill-tag" data-level="hands">Figma</li>
-                        <li class="skill-tag" data-level="working">MS Office</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Let's talk</h2>
-            <div class="contact-content">
-                <div class="contact-info" data-aos="fade-up">
-                    <p class="contact-lead">I am looking for a role where technical understanding and business thinking meet.</p>
-                    <ul class="roles" aria-label="Roles I am interested in">
-                        <li>Junior or Associate Business Analyst</li>
-                        <li>Product Operations Associate</li>
-                        <li>IT Implementation Associate</li>
-                        <li>ERP/CRM Functional Consultant Trainee</li>
-                        <li>Technical Customer Success Associate</li>
-                        <li>IT Project Coordinator</li>
-                    </ul>
-                    <a href="Yuvasri.pdf" download class="btn-primary"><i class="fas fa-download" aria-hidden="true"></i> Download Resume</a>
-                    <div class="contact-links">
-                        <a href="mailto:yuvas5466@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> yuvas5466@gmail.com</a>
-                        <a href="https://www.linkedin.com/in/yuvasri-govindarajan-530a65294" target="_blank" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
-                        <a href="https://github.com/Yuvasri494" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-                    </div>
-                </div>
-
-                <form id="contactForm" class="contact-form" data-aos="fade-up">
-                    <div class="form-group">
-                        <label for="name">Your name</label>
-                        <input type="text" id="name" name="name" autocomplete="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Your message</label>
-                        <textarea id="message" name="message" rows="6" required></textarea>
-                    </div>
-                    <button type="submit" class="btn-secondary submit-btn"><i class="fas fa-paper-plane" aria-hidden="true"></i> Write email</button>
-                    <p class="form-note" id="formNote" role="status">This opens your email app with the message filled in.</p>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>&copy; 2026 Yuvasri G</p>
-        <a href="#home">Back to top <i class="fas fa-arrow-up" aria-hidden="true"></i></a>
-    </footer>
-
-    <script>
-const $ = (s, root = document) => root.querySelector(s);
-const $$ = (s, root = document) => [...root.querySelectorAll(s)];
-const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
-const clamp = (n, min = 0, max = 1) => Math.min(max, Math.max(min, n));
-
-// ===== MOBILE MENU =====
-const hamburger = $('#hamburger');
-const navMenu = $('#navMenu');
-
-function setMenu(open) {
-    hamburger.classList.toggle('active', open);
-    navMenu.classList.toggle('active', open);
-    hamburger.setAttribute('aria-expanded', open);
-}
-hamburger.addEventListener('click', () => setMenu(!navMenu.classList.contains('active')));
-$$('a', navMenu).forEach(a => a.addEventListener('click', () => setMenu(false)));
-document.addEventListener('click', e => {
-    if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) setMenu(false);
-});
-document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') setMenu(false);
-});
-
-// ===== ACTIVE NAV LINK =====
-const sectionObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        $$('.nav-link').forEach(link => {
-            link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
-        });
-    });
-}, { rootMargin: '-45% 0px -54% 0px' });
-$$('section[id]').forEach(s => sectionObserver.observe(s));
-
-// ===== REVEAL ON SCROLL =====
-const revealObserver = new IntersectionObserver(entries => {
-    let order = 0;
-    entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        entry.target.style.transitionDelay = (order++ * 90) + 'ms';
-        entry.target.classList.add('aos-animate');
-        revealObserver.unobserve(entry.target);
-    });
-}, { rootMargin: '0px 0px -10% 0px' });
-$$('[data-aos]').forEach(el => revealObserver.observe(el));
-
-// ===== WORDS THAT LIGHT UP AS YOU SCROLL =====
-const statement = $('[data-words]');
-statement.innerHTML = statement.textContent.trim().split(/\s+/).map(w => `<span>${w}</span>`).join(' ');
-const words = $$('span', statement);
-
-// ===== MEDIFLOW PROCESS MAP =====
-const flow = $('#flow');
-const flowSvg = $('.flow-lines');
-const flowSteps = $$('.flow-steps li');
-let flowPaths = [];
-
-function drawFlow() {
-    const box = flow.getBoundingClientRect();
-    const at = flowSteps.map(li => {
-        const r = li.getBoundingClientRect();
-        return { x: r.left - box.left + r.width / 2, half: r.width / 2, top: r.top - box.top, bottom: r.bottom - box.top };
-    });
-    flowSvg.innerHTML = at.slice(1).map((b, i) => {
-        const a = at[i];
-        const dx = b.x - a.x;
-        const mid = (a.bottom + b.top) / 2;
-        const r = Math.min(12, (b.top - a.bottom) / 2);
-        const s = Math.sign(dx);
-        const d = b.top < a.bottom
-            ? `M${a.x + s * a.half} ${(a.top + a.bottom) / 2}H${b.x - s * b.half}`
-            : Math.abs(dx) < 2
-            ? `M${a.x} ${a.bottom}V${b.top}`
-            : `M${a.x} ${a.bottom}V${mid - r}Q${a.x} ${mid} ${a.x + s * r} ${mid}H${b.x - s * r}Q${b.x} ${mid} ${b.x} ${mid + r}V${b.top}`;
-        return `<path class="track" d="${d}"/><path class="draw" pathLength="1" d="${d}"/>`;
-    }).join('');
-    flowPaths = $$('.draw', flowSvg);
-}
-
-// ===== SCROLL-LINKED ANIMATION =====
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const root = document.documentElement;
-const navbar = $('.navbar');
-const heroImage = $('.hero-image');
-const pillarWrap = $('.pillars');
-const featureShot = $('.feature-shot');
-const timeline = $('.timeline');
-const cards = $$('.project-card');
-const wide = matchMedia('(min-width: 1025px)');
-const stacked = matchMedia('(min-width: 1025px) and (min-height: 760px)');
-let lastScroll = 0;
-let ticking = false;
+const cine = root.classList.contains('cine');
+const clamp = n => Math.min(1, Math.max(0, n));
 
-// 0 when the element's top reaches `from` (share of screen height), 1 when it reaches `to`
-function enter(el, from, to) {
-    const vh = innerHeight;
-    return clamp((vh * from - el.getBoundingClientRect().top) / (vh * (from - to)));
+// ===== MENU =====
+const nav = $('#nav'), toggle = $('#navToggle');
+function setMenu(open) {
+    nav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+    toggle.firstElementChild.textContent = open ? 'Close' : 'Menu';
+    $('#main').inert = open;
 }
-// 0 to 1 as a line at `at` of the screen travels through the whole element
-function through(el, at) {
-    const r = el.getBoundingClientRect();
-    return clamp((innerHeight * at - r.top) / r.height);
-}
+toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+$$('a', nav).forEach(a => a.addEventListener('click', () => setMenu(false)));
+addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); toggle.focus(); } });
+$('#navMenu').addEventListener('click', e => { if (e.target === e.currentTarget) setMenu(false); });
 
-function onScroll() {
-    ticking = false;
-    const y = scrollY;
-    const max = root.scrollHeight - innerHeight;
-    root.style.setProperty('--page', max > 0 ? y / max : 0);
+// ===== THE FILM: one scroll, one scene =====
+if (cine) {
+    const panels = $$('.panel');
+    // A scene can hold several moments (the About lines); each one is its own step
+    const subs = panels.map(p => $$('.sub', p));
+    const steps = panels.flatMap((p, i) => (subs[i].length ? subs[i] : [0]).map((s, k) => [i, k]));
+    const WAIT = 240, WIPE = 950;
+    let quiet = 0, span = WIPE, step = -1, from = 0, to = 0, back = false, started = -1e9, busyUntil = 0, boost = 0, last = 0;
 
-    navbar.classList.toggle('scrolled', y > 20);
-    const menuOpen = navMenu.classList.contains('active');
-    if (Math.abs(y - lastScroll) > 6) {
-        navbar.classList.toggle('hidden', y > lastScroll && y > 200 && !menuOpen);
-        lastScroll = y;
+    // The opening types "Yuvasri" once; below, the three roles are typed in turn
+    const name = $('.name'), who = name.textContent;
+    const lines = ['Business Analyst', 'Product Operations Associate', 'IT Implementation Associate'];
+    let typing;
+    $('.open-to').classList.add('sr-only');
+    $('h1').setAttribute('aria-label', 'Hi, I am ' + who);
+    name.innerHTML = `<span class="ghost">${who}</span><span class="key"></span>`;
+    $('.intro').insertAdjacentHTML('afterend', '<p class="roles" aria-hidden="true"><i>Open to roles as</i> <span></span>&#8203;</p>');
+    const key = name.lastChild, role = $('.roles span');
+
+    function typeRole(k, n, erase) {
+        const text = lines[k], full = n === text.length;
+        role.textContent = text.slice(0, n);
+        role.classList.toggle('rest', full && !erase);
+        if (full && !erase) typing = setTimeout(typeRole, 2300, k, n - 1, true);
+        else if (erase && !n) typing = setTimeout(typeRole, 350, (k + 1) % lines.length, 1, false);
+        else typing = setTimeout(typeRole, erase ? 22 : 48 + (n * 67) % 36, k, n + (erase ? -1 : 1), erase);
     }
-
-    // These show progress, so they run even with reduced motion
-    const f = through(flow, 0.72) * flowSteps.length;
-    flowSteps.forEach((li, i) => li.classList.toggle('on', reduceMotion || f > i + 0.15));
-    flowPaths.forEach((p, i) => { p.style.strokeDashoffset = reduceMotion ? 0 : 1 - clamp(f - i - 0.35); });
-    timeline.style.setProperty('--p', reduceMotion ? 1 : through(timeline, 0.7));
-
-    if (reduceMotion) return;
-
-    if (y < innerHeight) heroImage.style.setProperty('--p', y / innerHeight);
-
-    const lit = enter(statement, 0.85, 0.35) * words.length;
-    words.forEach((w, i) => { w.style.opacity = 0.2 + 0.8 * clamp(lit - i); });
-
-    pillarWrap.style.setProperty('--fan', wide.matches ? 1 - enter(pillarWrap, 0.95, 0.4) : 0);
-    featureShot.style.setProperty('--tilt', 1 - enter(featureShot, 1, 0.3));
-
-    cards.forEach((card, i) => {
-        const next = cards[i + 1];
-        card.style.setProperty('--under', stacked.matches && next ? enter(next, 0.9, 0.12) : 0);
-    });
-}
-function requestTick() {
-    if (!ticking) {
-        ticking = true;
-        requestAnimationFrame(onScroll);
+    function typeLetter(n) {
+        key.textContent = who.slice(0, n);
+        const done = n === who.length;
+        key.classList.toggle('cursor', !done);
+        role.classList.toggle('cursor', done);
+        name.classList.toggle('done', done);
+        typing = done ? setTimeout(typeRole, 350, 0, 1, false) : setTimeout(typeLetter, 130 + (n * 67) % 70, n + 1);
     }
-}
-addEventListener('scroll', requestTick, { passive: true });
-new ResizeObserver(() => { drawFlow(); requestTick(); }).observe(flow);
-addEventListener('resize', requestTick);
-drawFlow();
-onScroll();
+    function typeName(wait) {
+        role.textContent = '';
+        role.classList.remove('cursor', 'rest');
+        name.classList.remove('done');
+        key.textContent = '';
+        key.classList.add('cursor');
+        typing = setTimeout(typeLetter, wait, 1);
+    }
+    panels.forEach(p => $$('[data-rise], .rise > *', p).forEach((el, i) => el.style.setProperty('--n', i)));
 
-// ===== SKILL LEVELS =====
-const levelNames = { hands: 'hands-on', working: 'working knowledge', learning: 'learning' };
-$$('.skill-tag').forEach(tag => {
-    tag.insertAdjacentHTML('beforeend', `<span class="sr-only"> (${levelNames[tag.dataset.level]})</span>`);
-});
-const filterButtons = $$('.skill-filter button');
-filterButtons.forEach(btn => btn.addEventListener('click', () => {
-    filterButtons.forEach(b => {
-        b.classList.toggle('active', b === btn);
-        b.setAttribute('aria-pressed', b === btn);
-    });
-    $$('.skill-tag').forEach(tag => {
-        tag.classList.toggle('dim', btn.dataset.filter !== 'all' && tag.dataset.level !== btn.dataset.filter);
-    });
-}));
-
-// ===== CONTACT FORM (opens the visitor's email app) =====
-$('#contactForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const data = new FormData(e.target);
-    const subject = encodeURIComponent('Portfolio message from ' + data.get('name'));
-    const body = encodeURIComponent(data.get('message') + '\n\n' + data.get('name'));
-    location.href = `mailto:yuvas5466@gmail.com?subject=${subject}&body=${body}`;
-    $('#formNote').textContent = 'Press send in your email app to finish. If nothing opened, write to yuvas5466@gmail.com.';
-});
-
-// ===== CUSTOM CURSOR =====
-if (finePointer && !reduceMotion) {
-    const dot = $('.cursor-dot');
-    const ring = $('.cursor-outline');
-    addEventListener('mousemove', e => {
-        root.classList.add('has-cursor');
-        const to = `translate(${e.clientX}px, ${e.clientY}px)`;
-        dot.style.transform = to;
-        ring.animate({ transform: to }, { duration: 400, fill: 'forwards', easing: 'ease-out' });
-    }, { passive: true });
-    document.addEventListener('mouseover', e => {
-        ring.classList.toggle('big', !!e.target.closest('a, button'));
-    });
-}
-
-// ===== PARTICLES =====
-const canvas = $('#particles');
-const ctx = canvas.getContext('2d');
-let particles = [];
-let canvasWidth = 0;
-
-function setupParticles() {
-    // Phones change height when the address bar hides, so only restart on a width change
-    if (innerWidth === canvasWidth) return;
-    canvasWidth = innerWidth;
-    canvas.width = innerWidth;
-    canvas.height = innerHeight;
-    particles = Array.from({ length: innerWidth < 768 ? 24 : 60 }, () => ({
-        x: Math.random() * canvas.width,
-        y: Math.random() * canvas.height,
-        r: Math.random() * 1.4 + 0.6,
-        vx: Math.random() * 0.4 - 0.2,
-        vy: Math.random() * 0.4 - 0.2
-    }));
-}
-function drawParticles() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    ctx.lineWidth = 0.5;
-    ctx.fillStyle = 'rgba(0, 245, 255, 0.35)';
-    particles.forEach((p, i) => {
-        p.x += p.vx;
-        p.y += p.vy;
-        if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
-        if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fill();
-        for (let j = i + 1; j < particles.length; j++) {
-            const d = Math.hypot(p.x - particles[j].x, p.y - particles[j].y);
-            if (d > 130) continue;
-            ctx.strokeStyle = `rgba(0, 245, 255, ${(1 - d / 130) * 0.3})`;
-            ctx.beginPath();
-            ctx.moveTo(p.x, p.y);
-            ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.stroke();
+    function go(target, instant) {
+        target = Math.max(0, Math.min(steps.length - 1, target));
+        if (target === step) return;
+        const now = performance.now();
+        const [panel, sub] = steps[target];
+        finish();
+        back = target < step;
+        from = step < 0 ? panel : steps[step][0];
+        to = panel;
+        step = target;
+        subs[panel].forEach((el, i) => {
+            el.classList.toggle('now', i === sub);
+            el.classList.toggle('past', i < sub);
+        });
+        panels[panel].dataset.shot = sub;
+        panels[panel].classList.toggle('inside', from === to && !instant);   // already here: the next torch needs no wait
+        if (from !== to || instant) {
+            panels.forEach((p, i) => {
+                p.classList.toggle('on', i === to);
+                p.classList.toggle('leaving', i === from && from !== to);
+                p.inert = i !== to;
+            });
+            panels[to].scrollTop = back && !instant ? panels[to].scrollHeight : 0;
+            clearTimeout(typing);
+            if (to === 0) typeName(instant ? 900 : 1300);
+            const pair = [panels[from], panels[to]];
+            const walk = from !== to && !instant && pair.some(p => p.matches('.skillset')) && pair.every(p => p.matches('.skillset, .about'));
+            panels.forEach((p, i) => { p.classList.toggle('walk', walk && i === to); p.classList.toggle('gone', walk && i === from); });
+            const fly = !instant && from + to === 1;
+            span = walk ? 1500 : fly ? 1450 : WIPE;
+            if (fly) takeOff();
+            started = instant ? -1e9 : now;
+            busyUntil = instant ? 0 : now + WAIT + span + 60;
+        } else busyUntil = now + (panels[to].matches('.skillset') ? 1200 : panels[to].matches('.flight, .project, .constellation') ? 1000 : 750);
+        if (panels[to].classList.contains('flight')) boost = back ? -1 : 1;
+        const id = panels[to].id;
+        $$('#navMenu a').forEach(a => a.toggleAttribute('data-here', a.hash === '#' + (panels[to].dataset.nav || id)));
+        history.replaceState(null, '', target ? '#' + id : location.pathname + location.search);
+        $('#say').textContent = panels[to].getAttribute('aria-label');
+        root.classList.toggle('menu-away', !back && !instant && target < steps.length - 1);
+        quiet = now + 700;
+        paint(now);
+    }
+    // ----- Stars of the Experience flight: they drift, and rush past when the year changes -----
+    const sky = $('.stars'), pen = sky.getContext('2d'), space = sky.closest('.panel');
+    const stars = Array.from({ length: 420 }, () => ({ x: Math.random() * 2 - 1, y: Math.random() * 2 - 1, z: Math.random() }));
+    function fly(dt) {
+        if (!space.matches('.on, .leaving')) return;
+        const dpr = Math.min(devicePixelRatio, 1.5), w = Math.round(innerWidth * dpr), h = Math.round(innerHeight * dpr);
+        if (sky.width !== w || sky.height !== h) { sky.width = w; sky.height = h; }
+        const small = innerWidth < 1025, cx = w * (small ? 0.86 : 0.88), cy = h * (small ? 0.15 : 0.3), far = Math.max(w, h) * 0.3;
+        boost *= Math.exp(-dt * 2.6);
+        const v = (0.018 + boost * 0.95) * dt;
+        pen.clearRect(0, 0, w, h);
+        pen.lineCap = 'round';
+        for (const s of stars) {
+            const was = s.z;
+            s.z -= v;
+            const gone = Math.abs(s.x * far / s.z) > w || Math.abs(s.y * far / s.z) > h;
+            if (s.z < 0.03 || s.z > 1 || (gone && v > 0)) { s.z = v < 0 ? 0.06 + Math.random() * 0.3 : 0.5 + Math.random() * 0.5; s.x = Math.random() * 2 - 1; s.y = Math.random() * 2 - 1; continue; }
+            const tail = was + v * 2, near = 1 - s.z;
+            pen.strokeStyle = `rgba(255, ${s.x > 0 ? '232, 206' : '240, 255'}, ${(0.18 + near * 0.5) * Math.min(1, (1 - s.z) * 8 + 0.15)})`;
+            pen.lineWidth = (0.8 + near * 1.6) * dpr;
+            pen.beginPath();
+            pen.moveTo(cx + s.x * far / Math.max(tail, 0.03), cy + s.y * far / Math.max(tail, 0.03));
+            pen.lineTo(cx + s.x * far / s.z + 0.1, cy + s.y * far / s.z);
+            pen.stroke();
         }
+    }
+
+    // The portrait of the banner travels: it falls towards the viewer, grows and lands in About (and back again)
+    const flyer = $('.flyer'), ends = [$('.hero .face'), $('.portrait')];
+    let route = null;
+    function takeOff() {
+        root.classList.add('flying');
+        route = ends.map(el => {
+            const r = el.getBoundingClientRect();
+            return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height, r: parseFloat(getComputedStyle(el).borderTopLeftRadius) };
+        });
+        if (to === 0) route.reverse();
+        flight(0);
+    }
+    function flight(x) {
+        const [a, b] = route, e = x < 0.5 ? 4 * x ** 3 : 1 - (2 - 2 * x) ** 3 / 2, mix = k => a[k] + (b[k] - a[k]) * e, air = Math.sin(Math.PI * e);
+        const low = Math.max(a.y, b.y) + innerHeight * 0.42, top = to === 0 ? b.x : a.x;   // the curve hangs below the banner
+        const cx = (1 - e) ** 2 * a.x + 2 * e * (1 - e) * top + e * e * b.x, cy = (1 - e) ** 2 * a.y + 2 * e * (1 - e) * low + e * e * b.y;
+        flyer.style.width = mix('w') + 'px';
+        flyer.style.height = mix('h') + 'px';
+        flyer.style.borderRadius = mix('r') + 'px';
+        flyer.style.transform = `translate(${cx - mix('w') / 2}px, ${cy - mix('h') / 2}px) perspective(1100px) rotateY(${air * (to === 0 ? 26 : -26)}deg) rotateZ(${air * (to === 0 ? 5 : -5)}deg) scale(${1 + air * 0.14})`;
+    }
+
+    // ----- Skills: the skills fly out and circle around the name -----
+    const rings = $$('.torch').map(el => ({ el, panel: el.closest('.panel'), items: $$('li', el), since: 0, live: false, turn: 0, rush: 0 }));
+    let calm = 1, still = false;
+    rings.forEach(g => g.items.forEach(li => { li.addEventListener('pointerenter', e => { still = e.pointerType === 'mouse'; }); li.addEventListener('pointerleave', () => { still = false; }); }));
+    function circle(now, dt) {
+        calm += ((still ? 0 : 1) - calm) * Math.min(1, dt * 5);          // the circle stops under the mouse
+        const w = innerWidth, h = innerHeight, tall = w / h < 1.1;
+        const rx = tall ? Math.min(w * 0.355, 330) : Math.min(w * 0.365, 740), ry = h * (tall ? 0.315 : 0.335);
+        for (const g of rings) {
+            const live = g.panel.matches('.on') && g.el.matches('.now');
+            if (live && !g.live) {
+                g.since = now + (g.panel.matches('.walk') ? 1150 : g.panel.matches('.inside') ? 800 : 650);
+                g.turn = 0;
+            }
+            g.live = live;
+            if (!live && !g.panel.matches('.on, .leaving')) continue;
+            const t = (now - g.since) / 1000;
+            g.rush += ((live ? 0 : 2.4) - g.rush) * Math.min(1, dt * 6);    // it spins away when the camera moves on
+            if (t > 0) g.turn += dt * (0.085 * calm + g.rush);
+            g.items.forEach((li, i) => {
+                const x = clamp((t - i * 0.025) / 0.95), out = 1 - (1 - x) ** 4, spring = out + Math.sin(Math.PI * x) * 0.1 * (1 - x);
+                const angle = -Math.PI / 2 + (i + 0.5 * (g.items.length % 2 ? 0 : 1)) * 2 * Math.PI / g.items.length + g.turn - (1 - out) * 2.6;
+                const near = 1 + 0.07 * Math.sin(angle);
+                li.style.opacity = clamp(x * 5);
+                li.style.transform = `translate(${Math.cos(angle) * rx * spring}px, ${Math.sin(angle) * ry * spring}px) translateY(-50%) scale(${(0.25 + 0.75 * out) * near}) rotate(${(1 - out) * -50}deg)`;
+            });
+        }
+    }
+
+    // What the camera moves past: the stage itself, or the whole scene
+    const camera = p => p.matches('.skillset') ? $('.inner', p) : p;
+    function finish() {
+        route = null;
+        root.classList.remove('flying');
+        panels.forEach(p => { p.classList.remove('leaving'); p.style.opacity = ''; p.style.removeProperty('--near'); const c = camera(p); c.style.transform = c.style.opacity = ''; });
+        from = to;
+    }
+
+    function paint(now) {
+        if (from === to) return;
+        const x = clamp((now - started - WAIT) / span), old = panels[from], fresh = panels[to];
+        if (fresh.classList.contains('walk')) {
+            // The old scene passes the camera, the new one comes up out of the dark
+            const e = x < 0.5 ? 4 * x ** 3 : 1 - (2 - 2 * x) ** 3 / 2, far = 0.62, near = 1.9;
+            const show = clamp((x - 0.38) / 0.5), hide = clamp((x - 0.22) / 0.36);
+            camera(old).style.transform = `scale(${back ? 1 + (far - 1) * e : 1 + (near - 1) * e})`;
+            camera(fresh).style.transform = `scale(${back ? near + (1 - near) * e : far + (1 - far) * e})`;
+            camera(old).style.opacity = 1 - hide;
+            fresh.style.opacity = show * show * (3 - 2 * show);
+        } else {
+            // Everywhere else: a film dissolve, one scene melts into the next
+            const m = route ? clamp(x * 1.6) : x, melt = m * m * (3 - 2 * m);
+            fresh.style.opacity = melt;
+            fresh.style.setProperty('--near', 1.2 - 0.2 * melt);
+        }
+        if (route) flight(x);
+        if (x >= 1) finish();
+    }
+
+    // ----- Wheel, touch, keys -----
+    const room = dir => {                       // can this scene itself still scroll?
+        const p = panels[to];
+        return dir > 0 ? p.scrollTop + p.clientHeight < p.scrollHeight - 2 : p.scrollTop > 2;
+    };
+    const busy = () => performance.now() < busyUntil;
+    let lastWheel = 0, lastSize = 0, faint = 0, inner = false;
+    addEventListener('wheel', e => {
+        if (e.ctrlKey) return;                  // leave zoom alone
+        if (nav.classList.contains('open')) return e.preventDefault();
+        // One roll of the wheel, however long, is one step: only a pause starts the next one.
+        // On a touchpad a new swipe can come while the last one still glides: it is faint, then strong again.
+        const now = e.timeStamp, gap = now - lastWheel, size = Math.abs(e.deltaY);
+        faint = gap > 350 ? size : Math.min(faint, size);
+        const fresh = gap > 350 && (gap > 600 || size >= Math.min(30, lastSize)), again = faint < 20 && size >= 40 && size > lastSize;
+        if (again) faint = size;
+        lastWheel = now;
+        lastSize = size;
+        if (!size) return;
+        const dir = Math.sign(e.deltaY);
+        if (!busy() && room(dir)) { inner = true; return; }
+        e.preventDefault();
+        if (busy() || !(fresh || (again && !inner))) return;
+        inner = false;
+        go(step + dir);
+    }, { passive: false });
+
+    // Moving the mouse brings the menu back, like the controls of a film player
+    let trail = 0, moved = 0;
+    addEventListener('pointermove', e => {
+        const now = performance.now();
+        if (e.pointerType !== 'mouse' || now < quiet) { trail = 0; return; }
+        if (now - moved > 300) trail = 0;
+        moved = now;
+        trail += Math.abs(e.movementX) + Math.abs(e.movementY);
+        if (trail > 40 || e.clientY < 70) root.classList.remove('menu-away');
     });
-    if (!reduceMotion) requestAnimationFrame(drawParticles);
+
+    // Project screens lean a little towards the mouse
+    addEventListener('pointermove', e => {
+        if (e.pointerType !== 'mouse' || !panels[to].matches('.project')) return;
+        panels[to].style.setProperty('--mx', (e.clientX / innerWidth * 2 - 1).toFixed(3));
+        panels[to].style.setProperty('--my', (e.clientY / innerHeight * 2 - 1).toFixed(3));
+    });
+
+    let touch = null;
+    addEventListener('touchstart', e => {
+        touch = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, up: room(-1), down: room(1) } : null;
+    }, { passive: true });
+    addEventListener('touchend', e => {
+        if (!touch || busy() || nav.classList.contains('open')) return;
+        const dy = touch.y - e.changedTouches[0].clientY, dx = touch.x - e.changedTouches[0].clientX;
+        if (Math.abs(dy) < 45 || Math.abs(dy) < Math.abs(dx)) return;
+        if (dy > 0 ? !touch.down : !touch.up) go(step + Math.sign(dy));
+    }, { passive: true });
+
+    addEventListener('keydown', e => {
+        if (nav.classList.contains('open') || e.target.closest('input, textarea') || e.ctrlKey || e.altKey || e.metaKey) return;
+        if (e.key === ' ' && e.target.closest('a, button')) return;
+        const dir = { ArrowDown: 1, ArrowRight: 1, PageDown: 1, ' ': e.shiftKey ? -1 : 1, ArrowUp: -1, ArrowLeft: -1, PageUp: -1 }[e.key];
+        if (!dir && e.key !== 'Home' && e.key !== 'End') return;
+        e.preventDefault();
+        if (busy()) return;
+        if (!dir) return go(e.key === 'Home' ? 0 : steps.length - 1);
+        if (room(dir) && !/Left|Right/.test(e.key)) return panels[to].scrollBy({ top: dir * innerHeight * 0.6, behavior: 'smooth' });
+        go(step + dir);
+    });
+
+    const stepOf = hash => {
+        const i = panels.findIndex(p => '#' + p.id === hash);
+        return i < 0 ? -1 : steps.findIndex(s => s[0] === i);
+    };
+    $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+        e.preventDefault();
+        if (a.hash === '#main') return panels[to].focus();
+        go(stepOf(a.hash));
+    }));
+    addEventListener('hashchange', () => { const s = stepOf(location.hash); if (s >= 0) go(s); });
+
+    requestAnimationFrame(function frame() {
+        requestAnimationFrame(frame);
+        const now = performance.now();
+        paint(now);
+        fly(Math.min(0.05, (now - last) / 1000));
+        circle(now, Math.min(0.05, (now - last) / 1000));
+        last = now;
+    });
+
+    go(Math.max(0, stepOf(location.hash)), true);
+    requestAnimationFrame(() => root.classList.add('ready'));
 }
-setupParticles();
-drawParticles();
-addEventListener('resize', setupParticles);
-    </script>
+</script>
 </body>
 </html>
